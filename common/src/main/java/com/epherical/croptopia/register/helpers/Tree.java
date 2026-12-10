@@ -24,7 +24,7 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -215,13 +215,13 @@ public class Tree implements ItemConvertibleWithPlural, BlockConvertible {
     }
 
     public void registerBlock(RegisterFunction<Block> register) {
-        log = register.register(createIdentifier(name + "_log"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(SoundType.WOOD).strength(2.0F)
+        log = register.register(createIdentifier(name + "_log"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(BlockSoundSets.WOOD).strength(2.0F)
                 .setId(ResourceKey.create(Registries.BLOCK, id))));
-        strippedLog = register.register(createIdentifier("stripped_" + name + "_log"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(SoundType.WOOD).strength(2.0F)
+        strippedLog = register.register(createIdentifier("stripped_" + name + "_log"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(BlockSoundSets.WOOD).strength(2.0F)
                 .setId(ResourceKey.create(Registries.BLOCK, id))));
-        wood = register.register(createIdentifier(name + "_wood"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(SoundType.WOOD).strength(2.0F)
+        wood = register.register(createIdentifier(name + "_wood"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(BlockSoundSets.WOOD).strength(2.0F)
                 .setId(ResourceKey.create(Registries.BLOCK, id))));
-        strippedWood = register.register(createIdentifier("stripped_" + name + "_wood"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(SoundType.WOOD).strength(2.0F)
+        strippedWood = register.register(createIdentifier("stripped_" + name + "_wood"), (id) -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).ignitedByLava().sound(BlockSoundSets.WOOD).strength(2.0F)
                 .setId(ResourceKey.create(Registries.BLOCK, id))));
         leaves = register.register(createIdentifier(name + "_leaves"), CroptopiaCommon::createRegularLeavesBlock);
         saplingBlock = register.register(createIdentifier(name + "_sapling"), (id) -> new CroptopiaSaplingBlock(createTree(configuredFeatureKey), createSaplingSettings(id).ignitedByLava()));
@@ -230,7 +230,7 @@ public class Tree implements ItemConvertibleWithPlural, BlockConvertible {
     }
 
     private static TreeGrower createTree(ResourceKey<Feature> key) {
-        return new TreeGrower(key.identifier().toString(), WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
+        return new TreeGrower(WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
     }
 
     public static TreeFeature createBarkGen(int i, int j, int k, Block log, Block leaves) {

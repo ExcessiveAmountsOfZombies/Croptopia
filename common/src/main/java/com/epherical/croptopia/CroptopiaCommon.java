@@ -16,7 +16,7 @@ import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.LeavesBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.TintedParticleLeavesBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -60,26 +60,26 @@ public class CroptopiaCommon {
     }
 
     public static BlockBehaviour.Properties createCropSettings(Identifier id) {
-        return BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(SoundType.CROP)
+        return BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(BlockSoundSets.CROP)
                 .setId(ResourceKey.create(Registries.BLOCK, id));
     }
 
     public static LeafCropBlock createLeavesBlock(Identifier id) {
         return new LeafCropBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0.2F).ignitedByLava().randomTicks()
-                .sound(SoundType.GRASS).noOcclusion().isValidSpawn(CroptopiaCommon::canSpawnOnLeaves)
+                .sound(BlockSoundSets.GRASS).noOcclusion().isValidSpawn(CroptopiaCommon::canSpawnOnLeaves)
                 .isSuffocating((a, b, c) -> false).isViewBlocking((state, level, pos, box) -> false)
                 .setId(ResourceKey.create(Registries.BLOCK, id)));
     }
 
     public static LeavesBlock createRegularLeavesBlock(Identifier id) {
         return new TintedParticleLeavesBlock(0.01F, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0.2F)
-                .ignitedByLava().randomTicks().sound(SoundType.GRASS).noOcclusion()
+                .ignitedByLava().randomTicks().sound(BlockSoundSets.GRASS).noOcclusion()
                 .isValidSpawn(CroptopiaCommon::canSpawnOnLeaves).isSuffocating(CroptopiaCommon::never).isViewBlocking((state, level, pos, box) -> false)
                 .setId(ResourceKey.create(Registries.BLOCK, id)));
     }
 
     public static BlockBehaviour.Properties createSaplingSettings(Identifier id) {
-        return BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(SoundType.GRASS)
+        return BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(BlockSoundSets.GRASS)
                 .setId(ResourceKey.create(Registries.BLOCK, id));
     }
 

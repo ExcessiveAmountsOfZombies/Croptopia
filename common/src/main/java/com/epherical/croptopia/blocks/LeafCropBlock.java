@@ -100,7 +100,7 @@ public class LeafCropBlock extends CroptopiaCropBlock {
             world.setBlock(pos, this.getStateForAge(0), 2);
             world.gameEvent(GameEvent.BLOCK_DESTROY, pos, GameEvent.Context.of(player, state));
             if (world instanceof ServerLevel) {
-                for (ItemStack droppedStack : getDrops(state, (ServerLevel) world, pos, null)) {
+                for (ItemStack droppedStack : getDrops(state, (ServerLevel) world, pos, null, null, ItemStack.EMPTY)) {
                     popResourceFromFace(world, pos, hit.getDirection(), droppedStack);
                 }
                 return InteractionResult.CONSUME;

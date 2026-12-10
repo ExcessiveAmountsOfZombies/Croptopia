@@ -73,7 +73,7 @@ import java.util.concurrent.ExecutionException;
 
 import static com.epherical.croptopia.CroptopiaCommon.createGroup;
 import static com.epherical.croptopia.common.MiscNames.MOD_ID;
-import static net.minecraft.SharedConstants.IS_RUNNING_IN_IDE;
+import static net.minecraft.util.DevUtil.IS_RUNNING_IN_IDE;
 
 @Mod(CroptopiaNeoForge.MODID)
 public class CroptopiaNeoForge {

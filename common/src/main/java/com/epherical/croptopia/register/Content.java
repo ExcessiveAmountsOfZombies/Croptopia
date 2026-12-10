@@ -42,7 +42,7 @@ import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.material.MapColor;
@@ -503,7 +503,7 @@ public class Content {
         }
 
         SALT_ORE_BLOCK = register.register(createIdentifier(BlockNames.SALT_ORE), (id) -> new Block(BlockBehaviour.Properties.of()
-                .setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.SAND).strength(0.5F).sound(SoundType.SAND)));
+                .setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.SAND).strength(0.5F).sound(BlockSoundSets.SAND)));
     }
 
 

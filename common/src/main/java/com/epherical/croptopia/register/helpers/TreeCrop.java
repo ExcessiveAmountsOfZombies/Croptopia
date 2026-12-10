@@ -187,7 +187,7 @@ public class TreeCrop implements ItemConvertibleWithPlural, BlockConvertible {
     }
 
     private static TreeGrower createTree(ResourceKey<Feature> key) {
-        return new TreeGrower(key.identifier().toString(), WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
+        return new TreeGrower(WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
     }
 
     public static List<TreeCrop> copy() {
