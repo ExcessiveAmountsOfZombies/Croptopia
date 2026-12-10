@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:oat_seed",
+  "name": "Oats Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:oat_seed"
+    }
+  ]
+}

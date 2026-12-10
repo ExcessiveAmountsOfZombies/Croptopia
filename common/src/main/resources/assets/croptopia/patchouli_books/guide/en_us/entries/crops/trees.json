@@ -1,11 +1,15 @@
 {
-  "name": "Trees",
+  "category": "croptopia:crops/saplings",
   "icon": "croptopia:apple_sapling",
-  "category": "croptopia:crops",
+  "name": "Trees",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "In the world you can find various trees with custom crops growing on them. To harvest them you can right click them when they're fully grown."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_sapling"
     }
   ]
 }

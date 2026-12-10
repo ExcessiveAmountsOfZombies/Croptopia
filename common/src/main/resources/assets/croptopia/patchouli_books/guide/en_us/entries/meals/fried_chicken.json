@@ -1,7 +1,7 @@
 {
-  "name": "Fried Chicken",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:fried_chicken",
-  "category": "croptopia:meals",
+  "name": "Fried Chicken",
   "pages": [
     {
       "type": "patchouli:crafting",

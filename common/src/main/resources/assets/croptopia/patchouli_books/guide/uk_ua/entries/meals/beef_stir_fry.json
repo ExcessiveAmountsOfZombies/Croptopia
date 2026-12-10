@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:beef_stir_fry",
+  "name": "Яловичина з овочами",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_stir_fry",
+      "text": "Рецепт яловичини з овочами.",
+      "title": "Яловичина з овочами"
+    }
+  ]
+}

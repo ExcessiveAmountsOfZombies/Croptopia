@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:ajvar",
+  "name": "Айвар",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ajvar",
+      "text": "Рецепт айвару."
+    }
+  ]
+}

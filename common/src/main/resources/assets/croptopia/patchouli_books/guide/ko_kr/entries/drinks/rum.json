@@ -1,7 +1,7 @@
 {
-  "name": "럼주",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:rum",
-  "category": "croptopia:drinks",
+  "name": "럼주",
   "pages": [
     {
       "type": "patchouli:crafting",

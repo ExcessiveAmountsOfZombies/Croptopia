@@ -1,7 +1,7 @@
 {
-  "name": "식칼",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:knife",
-  "category": "croptopia:utensils",
+  "name": "식칼",
   "pages": [
     {
       "type": "patchouli:crafting",

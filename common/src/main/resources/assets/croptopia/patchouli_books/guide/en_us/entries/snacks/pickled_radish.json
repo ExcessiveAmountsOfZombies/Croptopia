@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:pickled_radish",
+  "name": "Pickled Radish",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pickled_radish"
+    }
+  ]
+}

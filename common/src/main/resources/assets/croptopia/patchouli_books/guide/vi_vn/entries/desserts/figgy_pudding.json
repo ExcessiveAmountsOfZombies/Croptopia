@@ -1,11 +1,11 @@
 {
-  "name": "Bánh pudding mận",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:figgy_pudding",
-  "category": "croptopia:desserts",
+  "name": "Bánh pudding mận",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_figgy_pudding",
+      "recipe": "croptopia:figgy_pudding",
       "text": "Công thức làm bánh pudding mận."
     }
   ]

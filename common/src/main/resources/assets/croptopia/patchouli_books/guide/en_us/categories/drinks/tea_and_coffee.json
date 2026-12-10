@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:drinks",
+  "description": "",
+  "icon": "croptopia:coffee",
+  "name": "Tea & Coffee",
+  "sortnum": 2
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Buttered Toast",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:buttered_toast",
-  "category": "croptopia:snacks",
+  "name": "Buttered Toast",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "치즈버거",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cheeseburger",
-  "category": "croptopia:meals",
+  "name": "치즈버거",
   "pages": [
     {
       "type": "patchouli:crafting",

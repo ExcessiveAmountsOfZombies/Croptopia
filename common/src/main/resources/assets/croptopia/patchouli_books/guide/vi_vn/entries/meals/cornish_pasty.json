@@ -1,11 +1,11 @@
 {
-  "name": "Bánh gối",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cornish_pasty",
-  "category": "croptopia:meals",
+  "name": "Bánh gối",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_cornish_pasty",
+      "recipe": "croptopia:cornish_pasty",
       "text": "Công thức làm bánh gối."
     }
   ]

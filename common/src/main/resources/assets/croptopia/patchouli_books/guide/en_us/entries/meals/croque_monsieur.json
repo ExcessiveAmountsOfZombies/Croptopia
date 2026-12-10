@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:croque_monsieur",
+  "name": "Croque Monsieur",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:croque_monsieur"
+    }
+  ]
+}

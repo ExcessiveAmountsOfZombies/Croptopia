@@ -1,12 +1,20 @@
 {
-  "name": "베이크드 빈즈",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:baked_beans",
-  "category": "croptopia:snacks",
+  "name": "베이크드 빈즈",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_beans_from_blackbean",
       "text": "베이크드 빈즈 레시피"
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:baked_beans"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_beans_from_smoking_blackbean"
     }
   ]
 }

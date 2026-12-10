@@ -1,11 +1,11 @@
 {
-  "name": "Cornish Pasty",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cornish_pasty",
-  "category": "croptopia:meals",
+  "name": "Cornish Pasty",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_cornish_pasty",
+      "recipe": "croptopia:cornish_pasty",
       "text": "Recipe for a cornish pasty."
     }
   ]

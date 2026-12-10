@@ -1,12 +1,16 @@
 {
-  "name": "Steamed Rice",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:beef_jerky",
-  "category": "croptopia:snacks",
+  "name": "Steamed Rice",
   "pages": [
     {
       "type": "patchouli:crafting",
       "recipe": "croptopia:steamed_rice",
       "text": "Recipe for making steamed rice."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_jerky"
     }
   ]
 }

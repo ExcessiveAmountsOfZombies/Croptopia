@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
+  "icon": "croptopia:bacon",
+  "name": "Бекон",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:bacon",
+      "text": "Рецепт бекону."
+    }
+  ]
+}

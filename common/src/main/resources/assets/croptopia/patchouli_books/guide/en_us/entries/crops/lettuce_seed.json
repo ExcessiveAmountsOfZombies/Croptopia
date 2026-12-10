@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:lettuce_seed",
+  "name": "Lettuce Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:lettuce_seed"
+    }
+  ]
+}

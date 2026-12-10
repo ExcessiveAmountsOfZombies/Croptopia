@@ -1,7 +1,7 @@
 {
-  "name": "Pumpkin Spice Latte",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:pumpkin_spice_latte",
-  "category": "croptopia:drinks",
+  "name": "Pumpkin Spice Latte",
   "pages": [
     {
       "type": "patchouli:crafting",

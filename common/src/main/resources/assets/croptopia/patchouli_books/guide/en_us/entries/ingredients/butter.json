@@ -1,7 +1,7 @@
 {
-  "name": "Butter",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:butter",
-  "category": "croptopia:ingredients",
+  "name": "Butter",
   "pages": [
     {
       "type": "patchouli:crafting",

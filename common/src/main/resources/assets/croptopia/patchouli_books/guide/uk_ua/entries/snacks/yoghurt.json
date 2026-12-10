@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:yoghurt",
+  "name": "Йогурт",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:yoghurt",
+      "text": "Рецепт приготування йогурту."
+    }
+  ]
+}

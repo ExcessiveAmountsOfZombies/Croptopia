@@ -1,7 +1,7 @@
 {
-  "name": "Tamales",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:tamales",
-  "category": "croptopia:meals",
+  "name": "Tamales",
   "pages": [
     {
       "type": "patchouli:crafting",

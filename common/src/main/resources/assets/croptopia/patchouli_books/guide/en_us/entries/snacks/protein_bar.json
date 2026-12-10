@@ -1,7 +1,7 @@
 {
-  "name": "Protein Bar",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:protein_bar",
-  "category": "croptopia:snacks",
+  "name": "Protein Bar",
   "pages": [
     {
       "type": "patchouli:crafting",

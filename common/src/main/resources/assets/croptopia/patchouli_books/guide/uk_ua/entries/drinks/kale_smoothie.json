@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:kale_smoothie",
+  "name": "Смузі з чорної к.",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kale_smoothie",
+      "text": "Рецепт смузі з чорної капусти."
+    }
+  ]
+}

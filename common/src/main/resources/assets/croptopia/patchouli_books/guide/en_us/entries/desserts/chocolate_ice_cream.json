@@ -1,11 +1,11 @@
 {
-  "name": "Chocolate Ice Cream",
+  "category": "croptopia:desserts/frozen_desserts",
   "icon": "croptopia:chocolate_ice_cream",
-  "category": "croptopia:desserts",
+  "name": "Chocolate Ice Cream",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_chocolate_ice_cream",
+      "recipe": "croptopia:chocolate_ice_cream",
       "text": "Recipe"
     }
   ]

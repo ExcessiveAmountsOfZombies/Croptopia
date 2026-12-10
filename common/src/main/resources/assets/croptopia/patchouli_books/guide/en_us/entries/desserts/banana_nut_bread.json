@@ -1,7 +1,7 @@
 {
-  "name": "Banana Nut Bread",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:banana_nut_bread",
-  "category": "croptopia:desserts",
+  "name": "Banana Nut Bread",
   "pages": [
     {
       "type": "patchouli:crafting",

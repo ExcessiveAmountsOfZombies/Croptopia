@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:limeade",
+  "name": "Лаймад",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:limeade",
+      "text": "Рецепт лаймаду."
+    }
+  ]
+}

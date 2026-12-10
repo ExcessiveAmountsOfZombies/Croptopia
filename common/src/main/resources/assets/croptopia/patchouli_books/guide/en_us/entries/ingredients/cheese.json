@@ -1,7 +1,7 @@
 {
-  "name": "Cheese",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:cheese",
-  "category": "croptopia:ingredients",
+  "name": "Cheese",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Cơm",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:steamed_rice",
-  "category": "croptopia:snacks",
+  "name": "Cơm",
   "pages": [
     {
       "type": "patchouli:crafting",

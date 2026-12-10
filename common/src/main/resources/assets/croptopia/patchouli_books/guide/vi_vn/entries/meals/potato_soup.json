@@ -1,11 +1,11 @@
 {
-  "name": "Súp khoai tây",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:potato_soup",
-  "category": "croptopia:meals",
+  "name": "Súp khoai tây",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_potato_soup",
+      "recipe": "croptopia:potato_soup",
       "text": "Công thức"
     }
   ]

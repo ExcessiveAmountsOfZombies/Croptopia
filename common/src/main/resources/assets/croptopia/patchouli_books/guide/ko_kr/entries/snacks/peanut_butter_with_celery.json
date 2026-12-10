@@ -1,11 +1,11 @@
 {
-  "name": "땅콩버터와 샐러리",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:peanut_butter_with_celery",
-  "category": "croptopia:snacks",
+  "name": "땅콩버터와 샐러리",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_peanut_butter_with_celery",
+      "recipe": "croptopia:peanut_butter_with_celery",
       "text": "땅콩버터와 샐러리 레시피"
     }
   ]

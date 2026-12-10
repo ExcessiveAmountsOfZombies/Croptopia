@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:snacks/fruit_and_nuts",
+  "icon": "croptopia:peanut_butter_with_celery",
+  "name": "Селера з маслом",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:peanut_butter_with_celery",
+      "text": "Рецепт приготування селери з арахісовим маслом.",
+      "title": "Селера з арах. маслом"
+    }
+  ]
+}

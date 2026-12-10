@@ -1,7 +1,7 @@
 {
-  "name": "Chicken and Noodles",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_noodles",
-  "category": "croptopia:meals",
+  "name": "Chicken and Noodles",
   "pages": [
     {
       "type": "patchouli:crafting",

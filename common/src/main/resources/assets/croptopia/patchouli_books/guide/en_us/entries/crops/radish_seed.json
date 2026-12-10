@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:radish_seed",
+  "name": "Radish Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:radish_seed"
+    }
+  ]
+}

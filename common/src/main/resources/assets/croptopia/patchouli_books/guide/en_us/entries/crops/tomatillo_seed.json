@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:tomatillo_seed",
+  "name": "Tomatillo Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tomatillo_seed"
+    }
+  ]
+}

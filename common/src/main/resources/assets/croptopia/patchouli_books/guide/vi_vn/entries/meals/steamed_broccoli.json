@@ -1,11 +1,11 @@
 {
-  "name": "Bông cải xanh hấp",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:steamed_broccoli",
-  "category": "croptopia:meals",
+  "name": "Bông cải xanh hấp",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_steamed_broccoli",
+      "recipe": "croptopia:steamed_broccoli",
       "text": "Công thức"
     }
   ]

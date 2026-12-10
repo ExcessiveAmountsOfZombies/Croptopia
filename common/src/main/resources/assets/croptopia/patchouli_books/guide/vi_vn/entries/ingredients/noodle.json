@@ -1,7 +1,7 @@
 {
-  "name": "Mì",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:noodle",
-  "category": "croptopia:ingredients",
+  "name": "Mì",
   "pages": [
     {
       "type": "patchouli:crafting",

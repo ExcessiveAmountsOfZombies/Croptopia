@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:hops_seed",
+  "name": "Hops Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:hops_seed"
+    }
+  ]
+}

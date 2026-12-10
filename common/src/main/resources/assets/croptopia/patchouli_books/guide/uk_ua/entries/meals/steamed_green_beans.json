@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:steamed_green_beans",
+  "name": "Парована с. квасоля",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_green_beans",
+      "text": "Рецепт парованої стручкової квасолі.",
+      "title": "Парована с. квасоля"
+    }
+  ]
+}

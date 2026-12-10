@@ -1,7 +1,7 @@
 {
-  "name": "치미창가",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chimichanga",
-  "category": "croptopia:meals",
+  "name": "치미창가",
   "pages": [
     {
       "type": "patchouli:crafting",

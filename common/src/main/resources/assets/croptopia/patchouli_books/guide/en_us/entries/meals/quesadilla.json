@@ -1,7 +1,7 @@
 {
-  "name": "Quesadilla",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:quesadilla",
-  "category": "croptopia:meals",
+  "name": "Quesadilla",
   "pages": [
     {
       "type": "patchouli:crafting",

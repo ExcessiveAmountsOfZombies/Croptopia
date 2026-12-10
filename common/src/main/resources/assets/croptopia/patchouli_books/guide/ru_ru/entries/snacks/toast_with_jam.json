@@ -1,7 +1,7 @@
 {
-  "name": "Тост с вареньем",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast_with_jam",
-  "category": "croptopia:snacks",
+  "name": "Тост с вареньем",
   "pages": [
     {
       "type": "patchouli:crafting",

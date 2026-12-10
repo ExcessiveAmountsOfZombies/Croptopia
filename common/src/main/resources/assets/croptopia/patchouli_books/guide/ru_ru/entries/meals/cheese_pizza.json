@@ -1,7 +1,7 @@
 {
-  "name": "Сырная пицца",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:cheese_pizza",
-  "category": "croptopia:meals",
+  "name": "Сырная пицца",
   "pages": [
     {
       "type": "patchouli:crafting",

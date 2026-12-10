@@ -1,12 +1,20 @@
 {
-  "name": "건포도",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:raisins",
-  "category": "croptopia:snacks",
+  "name": "건포도",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:raisins_from_grape",
       "text": "건포도 레시피"
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:raisins"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:raisins_from_smoking_grape"
     }
   ]
 }

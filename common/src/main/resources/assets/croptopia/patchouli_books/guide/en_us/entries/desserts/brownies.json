@@ -1,7 +1,7 @@
 {
-  "name": "Brownies",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:brownies",
-  "category": "croptopia:desserts",
+  "name": "Brownies",
   "pages": [
     {
       "type": "patchouli:crafting",

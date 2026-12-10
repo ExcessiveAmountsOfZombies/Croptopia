@@ -1,7 +1,7 @@
 {
-  "name": "Frying Pan",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:frying_pan",
-  "category": "croptopia:utensils",
+  "name": "Frying Pan",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/baking_staples",
+  "icon": "croptopia:noodle",
+  "name": "Локшина",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:noodle",
+      "text": "Рецепт локшини."
+    }
+  ]
+}

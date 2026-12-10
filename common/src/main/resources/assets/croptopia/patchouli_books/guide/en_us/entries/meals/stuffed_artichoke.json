@@ -1,11 +1,11 @@
 {
-  "name": "Stuffed Artichoke",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:stuffed_artichoke",
-  "category": "croptopia:meals",
+  "name": "Stuffed Artichoke",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_stuffed_artichoke",
+      "recipe": "croptopia:stuffed_artichoke",
       "text": "Recipe"
     }
   ]

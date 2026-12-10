@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:cinnamon_roll",
+  "name": "Cinnamon Roll",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cinnamon_roll"
+    }
+  ]
+}

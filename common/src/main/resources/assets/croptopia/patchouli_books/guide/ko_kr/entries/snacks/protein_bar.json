@@ -1,7 +1,7 @@
 {
-  "name": "프로틴 바",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:protein_bar",
-  "category": "croptopia:snacks",
+  "name": "프로틴 바",
   "pages": [
     {
       "type": "patchouli:crafting",

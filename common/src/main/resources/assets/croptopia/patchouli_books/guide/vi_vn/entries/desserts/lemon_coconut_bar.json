@@ -1,11 +1,11 @@
 {
-  "name": "Bánh chanh và dừa nướng",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:lemon_coconut_bar",
-  "category": "croptopia:desserts",
+  "name": "Bánh chanh và dừa nướng",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_lemon_coconut_bar",
+      "recipe": "croptopia:lemon_coconut_bar",
       "text": "Công thức"
     }
   ]

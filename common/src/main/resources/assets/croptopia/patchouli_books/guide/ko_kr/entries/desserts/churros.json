@@ -1,7 +1,7 @@
 {
-  "name": "츄러스",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:churros",
-  "category": "croptopia:desserts",
+  "name": "츄러스",
   "pages": [
     {
       "type": "patchouli:crafting",

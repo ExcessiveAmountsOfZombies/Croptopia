@@ -1,7 +1,7 @@
 {
-  "name": "오르차타",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:horchata",
-  "category": "croptopia:drinks",
+  "name": "오르차타",
   "pages": [
     {
       "type": "patchouli:crafting",

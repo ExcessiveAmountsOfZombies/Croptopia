@@ -1,7 +1,7 @@
 {
-  "name": "건포도 귀리 쿠키",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:raisin_oatmeal_cookie",
-  "category": "croptopia:desserts",
+  "name": "건포도 귀리 쿠키",
   "pages": [
     {
       "type": "patchouli:crafting",

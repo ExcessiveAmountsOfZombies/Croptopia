@@ -1,11 +1,11 @@
 {
-  "name": "Bánh trái cây",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:fruit_cake",
-  "category": "croptopia:desserts",
+  "name": "Bánh trái cây",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_fruit_cake",
+      "recipe": "croptopia:fruit_cake",
       "text": "Công thức"
     }
   ]

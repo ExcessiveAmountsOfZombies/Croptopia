@@ -1,7 +1,7 @@
 {
-  "name": "Chili Relleno",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chili_relleno",
-  "category": "croptopia:meals",
+  "name": "Chili Relleno",
   "pages": [
     {
       "type": "patchouli:crafting",

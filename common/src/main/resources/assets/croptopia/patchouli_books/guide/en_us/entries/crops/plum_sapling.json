@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:plum_sapling",
+  "name": "Plum Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:plum_sapling"
+    }
+  ]
+}

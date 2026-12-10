@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:peanut_butter_and_jam",
+  "name": "Арахіс. з джемом",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:peanut_butter_and_jam",
+      "text": "Рецепту сендвічу з арахісовим маслом і джемом.",
+      "title": "Арахіс. масло з джемом"
+    }
+  ]
+}

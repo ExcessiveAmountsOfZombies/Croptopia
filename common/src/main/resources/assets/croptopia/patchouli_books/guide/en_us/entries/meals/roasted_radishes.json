@@ -1,11 +1,11 @@
 {
-  "name": "Roasted Radishes",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:roasted_radishes",
-  "category": "croptopia:meals",
+  "name": "Roasted Radishes",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_roasted_radishes",
+      "recipe": "croptopia:roasted_radishes",
       "text": "Recipe"
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:baked_crepes",
+  "name": "Baked Crêpes",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:baked_crepes"
+    }
+  ]
+}

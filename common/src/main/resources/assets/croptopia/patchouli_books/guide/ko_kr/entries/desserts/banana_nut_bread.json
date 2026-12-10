@@ -1,7 +1,7 @@
 {
-  "name": "바나나 견과류 빵",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:banana_nut_bread",
-  "category": "croptopia:desserts",
+  "name": "바나나 견과류 빵",
   "pages": [
     {
       "type": "patchouli:crafting",

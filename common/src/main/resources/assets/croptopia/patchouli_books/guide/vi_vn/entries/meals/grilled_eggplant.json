@@ -1,11 +1,11 @@
 {
-  "name": "Cà tím nướng",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:grilled_eggplant",
-  "category": "croptopia:meals",
+  "name": "Cà tím nướng",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_grilled_eggplant",
+      "recipe": "croptopia:grilled_eggplant",
       "text": "Công thức"
     }
   ]

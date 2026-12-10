@@ -1,7 +1,7 @@
 {
-  "name": "계란말이",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:egg_roll",
-  "category": "croptopia:meals",
+  "name": "계란말이",
   "pages": [
     {
       "type": "patchouli:crafting",

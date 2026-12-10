@@ -1,7 +1,7 @@
 {
-  "name": "매콤달콤 단호박 라떼",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:pumpkin_spice_latte",
-  "category": "croptopia:drinks",
+  "name": "매콤달콤 단호박 라떼",
   "pages": [
     {
       "type": "patchouli:crafting",

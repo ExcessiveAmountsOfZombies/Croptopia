@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/fish_and_seafood",
+  "icon": "croptopia:fish_and_chips",
+  "name": "Риба з картоплею фрі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fish_and_chips",
+      "text": "Рецепт приготування риби з картоплею фрі."
+    }
+  ]
+}

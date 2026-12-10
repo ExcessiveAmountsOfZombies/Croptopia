@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:eggplant_parmesan",
+  "name": "Баклажан з парм.",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eggplant_parmesan",
+      "text": "Рецепт баклажана з пармезаном."
+    }
+  ]
+}

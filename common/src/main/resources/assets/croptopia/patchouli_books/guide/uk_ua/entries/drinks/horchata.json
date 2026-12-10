@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:horchata",
+  "name": "Орчата",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:horchata",
+      "text": "Рецепт орчати."
+    }
+  ]
+}

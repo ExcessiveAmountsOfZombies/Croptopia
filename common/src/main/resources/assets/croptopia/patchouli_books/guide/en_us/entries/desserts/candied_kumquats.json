@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:candied_kumquats",
+  "name": "Candied Kumquats",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:candied_kumquats"
+    }
+  ]
+}

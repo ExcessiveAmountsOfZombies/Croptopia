@@ -1,7 +1,7 @@
 {
-  "name": "Bánh quy yến mạch nho khô",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:oatmeal",
-  "category": "croptopia:snacks",
+  "name": "Bánh quy yến mạch nho khô",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:apricot_sapling",
+  "name": "Apricot Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apricot_sapling"
+    }
+  ]
+}

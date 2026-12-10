@@ -1,7 +1,7 @@
 {
-  "name": "Соевое молоко",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:soy_milk",
-  "category": "croptopia:drinks",
+  "name": "Соевое молоко",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "옥수수 껍질",
+  "category": "croptopia:ingredients/dyes_and_other_supplies",
   "icon": "croptopia:corn_husk",
-  "category": "croptopia:ingredients",
+  "name": "옥수수 껍질",
   "pages": [
     {
       "type": "patchouli:crafting",

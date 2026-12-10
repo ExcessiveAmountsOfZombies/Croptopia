@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:lemon_chicken",
+  "name": "Лимонна курятина",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:lemon_chicken",
+      "text": "Рецепт лимонної курятини."
+    }
+  ]
+}

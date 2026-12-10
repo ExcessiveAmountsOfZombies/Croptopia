@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:meals",
+  "description": "",
+  "icon": "croptopia:steamed_crab",
+  "name": "Fish & Seafood",
+  "sortnum": 2
+}

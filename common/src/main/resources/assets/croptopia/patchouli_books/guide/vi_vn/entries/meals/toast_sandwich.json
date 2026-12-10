@@ -1,11 +1,11 @@
 {
-  "name": "Bánh mì sandwich",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:toast_sandwich",
-  "category": "croptopia:meals",
+  "name": "Bánh mì sandwich",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_toast_sandwich",
+      "recipe": "croptopia:toast_sandwich",
       "text": "Công thức"
     }
   ]

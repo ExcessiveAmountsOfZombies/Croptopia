@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:hashed_brown",
+  "name": "Hashed Browns",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:hashed_brown"
+    }
+  ]
+}

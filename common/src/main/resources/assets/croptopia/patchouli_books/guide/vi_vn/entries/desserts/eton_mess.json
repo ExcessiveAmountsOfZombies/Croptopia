@@ -1,11 +1,11 @@
 {
-  "name": "Bánh kem mứt",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:eton_mess",
-  "category": "croptopia:desserts",
+  "name": "Bánh kem mứt",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_eton_mess",
+      "recipe": "croptopia:eton_mess",
       "text": "Công thức làm bánh kem mứt."
     }
   ]

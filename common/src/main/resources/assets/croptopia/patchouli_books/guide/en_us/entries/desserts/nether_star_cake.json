@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:nether_star_cake",
+  "name": "Nether Star Cake",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nether_star_cake"
+    }
+  ]
+}

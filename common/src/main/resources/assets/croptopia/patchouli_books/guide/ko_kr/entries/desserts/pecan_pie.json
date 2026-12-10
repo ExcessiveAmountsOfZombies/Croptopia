@@ -1,7 +1,7 @@
 {
-  "name": "피칸 파이",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:pecan_pie",
-  "category": "croptopia:desserts",
+  "name": "피칸 파이",
   "pages": [
     {
       "type": "patchouli:crafting",

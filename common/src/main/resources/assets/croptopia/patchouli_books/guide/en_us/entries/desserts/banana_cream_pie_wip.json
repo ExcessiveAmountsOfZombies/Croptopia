@@ -1,7 +1,7 @@
 {
-  "name": "Banana Cream Pie",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:banana_cream_pie",
-  "category": "croptopia:desserts",
+  "name": "Banana Cream Pie",
   "pages": [
     {
       "type": "patchouli:crafting",

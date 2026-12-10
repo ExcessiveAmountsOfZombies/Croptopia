@@ -1,7 +1,7 @@
 {
-  "name": "돼지고기 콩조림",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:pork_and_beans",
-  "category": "croptopia:snacks",
+  "name": "돼지고기 콩조림",
   "pages": [
     {
       "type": "patchouli:crafting",

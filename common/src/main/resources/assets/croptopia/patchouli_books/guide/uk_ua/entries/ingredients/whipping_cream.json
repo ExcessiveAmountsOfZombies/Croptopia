@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/dairy",
+  "icon": "croptopia:whipping_cream",
+  "name": "Збиті вершки",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:whipping_cream",
+      "text": "Рецепт збиитих вершків."
+    }
+  ]
+}

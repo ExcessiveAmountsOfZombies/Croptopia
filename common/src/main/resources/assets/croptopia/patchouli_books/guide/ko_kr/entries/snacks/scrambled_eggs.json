@@ -1,7 +1,7 @@
 {
-  "name": "스크램블 에그",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:scrambled_eggs",
-  "category": "croptopia:snacks",
+  "name": "스크램블 에그",
   "pages": [
     {
       "type": "patchouli:crafting",

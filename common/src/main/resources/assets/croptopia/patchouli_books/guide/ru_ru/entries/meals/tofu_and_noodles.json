@@ -1,7 +1,7 @@
 {
-  "name": "Клёцки с тофу",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:tofu_and_dumplings",
-  "category": "croptopia:meals",
+  "name": "Клёцки с тофу",
   "pages": [
     {
       "type": "patchouli:crafting",

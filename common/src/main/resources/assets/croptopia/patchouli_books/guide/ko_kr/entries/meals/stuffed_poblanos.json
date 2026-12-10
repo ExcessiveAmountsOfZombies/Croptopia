@@ -1,7 +1,7 @@
 {
-  "name": "속을 채운 포블라노스",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:stuffed_poblanos",
-  "category": "croptopia:meals",
+  "name": "속을 채운 포블라노스",
   "pages": [
     {
       "type": "patchouli:crafting",

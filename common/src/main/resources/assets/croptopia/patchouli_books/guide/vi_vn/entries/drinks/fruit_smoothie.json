@@ -1,7 +1,7 @@
 {
-  "name": "Sinh tố trái cây",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:fruit_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Sinh tố trái cây",
   "pages": [
     {
       "type": "patchouli:crafting",

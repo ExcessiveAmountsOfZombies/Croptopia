@@ -1,7 +1,7 @@
 {
-  "name": "Salads",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:cucumber_salad",
-  "category": "croptopia:snacks",
+  "name": "Salads",
   "pages": [
     {
       "type": "patchouli:crafting",

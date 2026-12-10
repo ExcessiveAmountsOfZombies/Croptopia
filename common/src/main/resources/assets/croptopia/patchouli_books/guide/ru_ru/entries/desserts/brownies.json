@@ -1,7 +1,7 @@
 {
-  "name": "Шоколадные брауни",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:brownies",
-  "category": "croptopia:desserts",
+  "name": "Шоколадные брауни",
   "pages": [
     {
       "type": "patchouli:crafting",

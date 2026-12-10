@@ -1,7 +1,7 @@
 {
-  "name": "Яблочный пирог",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:apple_pie",
-  "category": "croptopia:desserts",
+  "name": "Яблочный пирог",
   "pages": [
     {
       "type": "patchouli:crafting",

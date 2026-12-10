@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:rhubarb_seed",
+  "name": "Rhubarb Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rhubarb_seed"
+    }
+  ]
+}

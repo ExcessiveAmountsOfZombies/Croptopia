@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:vanilla_ice_cream",
+  "name": "Vanilla Ice Cream",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:vanilla_ice_cream"
+    }
+  ]
+}

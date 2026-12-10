@@ -1,7 +1,7 @@
 {
-  "name": "버터 토스트",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:buttered_toast",
-  "category": "croptopia:snacks",
+  "name": "버터 토스트",
   "pages": [
     {
       "type": "patchouli:crafting",

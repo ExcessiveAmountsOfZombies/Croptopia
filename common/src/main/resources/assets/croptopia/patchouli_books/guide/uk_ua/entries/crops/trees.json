@@ -1,0 +1,15 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:apple_sapling",
+  "name": "Дерева",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "У світі можна знайти різні дерева, на яких ростуть власні культури. Щоб зібрати їх ви можете клацнути по них Пкм, коли вони повністю виростуть."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_sapling"
+    }
+  ]
+}

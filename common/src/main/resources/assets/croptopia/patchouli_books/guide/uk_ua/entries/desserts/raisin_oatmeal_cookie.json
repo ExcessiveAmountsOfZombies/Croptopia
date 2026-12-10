@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:raisin_oatmeal_cookie",
+  "name": "Вівсяне печиво",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:raisin_oatmeal_cookie",
+      "text": "Рецепт вівсяного печива з родзинками.",
+      "title": "Вівсяне печиво з родз."
+    }
+  ]
+}

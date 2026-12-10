@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
+  "icon": "croptopia:tofu",
+  "name": "Тофу",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tofu",
+      "text": "Рецепт тофу."
+    }
+  ]
+}

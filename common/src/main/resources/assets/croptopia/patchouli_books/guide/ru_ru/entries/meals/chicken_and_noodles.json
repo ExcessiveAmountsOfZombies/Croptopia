@@ -1,7 +1,7 @@
 {
-  "name": "Курица с лапшой",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_noodles",
-  "category": "croptopia:meals",
+  "name": "Курица с лапшой",
   "pages": [
     {
       "type": "patchouli:crafting",

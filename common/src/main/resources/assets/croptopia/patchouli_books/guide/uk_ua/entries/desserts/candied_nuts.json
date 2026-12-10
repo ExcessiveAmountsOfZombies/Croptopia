@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:candied_nuts",
+  "name": "Цукровані горіхи",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:candied_nuts",
+      "text": "Рецепт цукрованих горіхів."
+    }
+  ]
+}

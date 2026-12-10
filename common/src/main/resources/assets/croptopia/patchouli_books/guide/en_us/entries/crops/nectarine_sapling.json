@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:nectarine_sapling",
+  "name": "Nectarine Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nectarine_sapling"
+    }
+  ]
+}

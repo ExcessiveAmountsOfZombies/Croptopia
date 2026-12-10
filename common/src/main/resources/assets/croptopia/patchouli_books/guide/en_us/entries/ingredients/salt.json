@@ -1,11 +1,19 @@
 {
-  "name": "Salt",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:salt",
-  "category": "croptopia:ingredients",
+  "name": "Salt",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "Salt generates uncommonly in River and Ice River biomes. They look like a whiter version of sand."
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:salt_from_smoking_water_bottle"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:salt_from_water_bottle"
     }
   ]
 }

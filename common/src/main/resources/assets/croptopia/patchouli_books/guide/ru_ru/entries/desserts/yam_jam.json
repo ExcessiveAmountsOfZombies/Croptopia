@@ -1,7 +1,7 @@
 {
-  "name": "Варенье из батата",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:yam_jam",
-  "category": "croptopia:desserts",
+  "name": "Варенье из батата",
   "pages": [
     {
       "type": "patchouli:crafting",

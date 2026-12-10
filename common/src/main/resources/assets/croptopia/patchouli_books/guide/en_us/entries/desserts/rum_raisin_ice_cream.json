@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:rum_raisin_ice_cream",
+  "name": "Rum Raisin Ice Cream",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rum_raisin_ice_cream"
+    }
+  ]
+}

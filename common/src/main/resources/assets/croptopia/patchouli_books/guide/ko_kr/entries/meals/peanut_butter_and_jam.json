@@ -1,7 +1,7 @@
 {
-  "name": "땅콩버터와 잼",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:peanut_butter_and_jam",
-  "category": "croptopia:meals",
+  "name": "땅콩버터와 잼",
   "pages": [
     {
       "type": "patchouli:crafting",

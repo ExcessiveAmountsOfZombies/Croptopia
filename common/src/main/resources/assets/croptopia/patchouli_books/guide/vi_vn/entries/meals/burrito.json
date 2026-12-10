@@ -1,7 +1,7 @@
 {
-  "name": "Bánh burrito",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:burrito",
-  "category": "croptopia:meals",
+  "name": "Bánh burrito",
   "pages": [
     {
       "type": "patchouli:crafting",

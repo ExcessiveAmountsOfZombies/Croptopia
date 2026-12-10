@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:utensils/tools_and_guide",
+  "icon": "croptopia:guide",
+  "name": "Croptopia",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:guide"
+    }
+  ]
+}

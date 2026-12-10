@@ -1,11 +1,19 @@
 {
-  "name": "소금",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:salt",
-  "category": "croptopia:ingredients",
+  "name": "소금",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "소금은 강 바이옴들에 가끔 자연적으로 생성되는 소금덩이에서 얻을 수 있습니다. 소금덩이는 조금 더 하얀 모래처럼 생겼습니다."
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:salt_from_smoking_water_bottle"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:salt_from_water_bottle"
     }
   ]
 }

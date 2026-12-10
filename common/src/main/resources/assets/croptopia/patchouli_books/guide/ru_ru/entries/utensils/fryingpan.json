@@ -1,7 +1,7 @@
 {
-  "name": "Кастрюля",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:cooking_pot",
-  "category": "croptopia:utensils",
+  "name": "Кастрюля",
   "pages": [
     {
       "type": "patchouli:crafting",

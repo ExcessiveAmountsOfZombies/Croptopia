@@ -1,7 +1,7 @@
 {
-  "name": "Mì gà",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_noodles",
-  "category": "croptopia:meals",
+  "name": "Mì gà",
   "pages": [
     {
       "type": "patchouli:crafting",

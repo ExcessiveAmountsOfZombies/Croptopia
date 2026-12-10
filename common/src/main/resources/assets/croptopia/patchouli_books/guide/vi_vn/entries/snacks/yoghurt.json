@@ -1,7 +1,7 @@
 {
-  "name": "Sữa chua",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:yoghurt",
-  "category": "croptopia:snacks",
+  "name": "Sữa chua",
   "pages": [
     {
       "type": "patchouli:crafting",

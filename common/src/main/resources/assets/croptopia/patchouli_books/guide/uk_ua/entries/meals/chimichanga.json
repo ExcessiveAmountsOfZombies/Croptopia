@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:chimichanga",
+  "name": "Чимічанга",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chimichanga",
+      "text": "Рецепт приготування чимічанги."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:artichoke_dip",
+  "name": "Дип з артишоку",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:artichoke_dip",
+      "text": "Рецепт дипу з артишоку."
+    }
+  ]
+}

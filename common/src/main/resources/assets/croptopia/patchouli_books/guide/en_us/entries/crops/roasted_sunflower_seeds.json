@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:roasted_sunflower_seeds",
+  "name": "Roasted Sunflower Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_sunflower_seeds"
+    }
+  ]
+}

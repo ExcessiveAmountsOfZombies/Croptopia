@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:stir_fry",
+  "name": "Мало смажені овочі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:stir_fry",
+      "text": "Рецепт мало смажених овочів."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Tostada",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:tostada",
-  "category": "croptopia:meals",
+  "name": "Tostada",
   "pages": [
     {
       "type": "patchouli:crafting",

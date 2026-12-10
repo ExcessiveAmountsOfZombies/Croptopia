@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:crema",
+  "name": "Вершки",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:crema",
+      "text": "Рецепт вершків."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:burrito",
+  "name": "Бурито",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:burrito",
+      "text": "Рецепт бурито."
+    }
+  ]
+}

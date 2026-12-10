@@ -1,7 +1,7 @@
 {
-  "name": "Kẹo hạt",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:candied_nuts",
-  "category": "croptopia:desserts",
+  "name": "Kẹo hạt",
   "pages": [
     {
       "type": "patchouli:crafting",

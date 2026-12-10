@@ -1,7 +1,7 @@
 {
-  "name": "Картофель-фри",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:french_fries",
-  "category": "croptopia:snacks",
+  "name": "Картофель-фри",
   "pages": [
     {
       "type": "patchouli:crafting",

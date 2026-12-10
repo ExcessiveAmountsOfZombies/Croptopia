@@ -1,7 +1,7 @@
 {
-  "name": "Фасолевая икра",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:refried_beans",
-  "category": "croptopia:meals",
+  "name": "Фасолевая икра",
   "pages": [
     {
       "type": "patchouli:crafting",

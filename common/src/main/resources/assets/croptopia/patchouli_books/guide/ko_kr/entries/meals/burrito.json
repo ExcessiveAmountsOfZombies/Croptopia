@@ -1,7 +1,7 @@
 {
-  "name": "부리토",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:burrito",
-  "category": "croptopia:meals",
+  "name": "부리토",
   "pages": [
     {
       "type": "patchouli:crafting",

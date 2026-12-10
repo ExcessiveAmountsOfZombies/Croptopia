@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/tea_and_coffee",
+  "icon": "croptopia:tea",
+  "name": "Чай",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tea",
+      "text": "Рецепт чаю."
+    }
+  ]
+}

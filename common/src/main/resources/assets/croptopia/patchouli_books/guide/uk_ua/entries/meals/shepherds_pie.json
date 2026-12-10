@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:shepherds_pie",
+  "name": "Пастуший пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:shepherds_pie",
+      "text": "Рецепт пастушого пирога."
+    }
+  ]
+}

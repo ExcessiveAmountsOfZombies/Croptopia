@@ -1,7 +1,7 @@
 {
-  "name": "Churros",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:churros",
-  "category": "croptopia:desserts",
+  "name": "Churros",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "스쿼시 스파게티",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:spaghetti_squash",
-  "category": "croptopia:meals",
+  "name": "스쿼시 스파게티",
   "pages": [
     {
       "type": "patchouli:crafting",

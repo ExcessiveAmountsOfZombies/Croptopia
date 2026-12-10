@@ -1,7 +1,7 @@
 {
-  "name": "Фруктовый коктейль",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:fruit_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Фруктовый коктейль",
   "pages": [
     {
       "type": "patchouli:crafting",

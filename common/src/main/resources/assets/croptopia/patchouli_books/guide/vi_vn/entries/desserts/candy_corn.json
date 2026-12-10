@@ -1,7 +1,7 @@
 {
-  "name": "Kẹo ngô",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:candy_corn",
-  "category": "croptopia:desserts",
+  "name": "Kẹo ngô",
   "pages": [
     {
       "type": "patchouli:crafting",

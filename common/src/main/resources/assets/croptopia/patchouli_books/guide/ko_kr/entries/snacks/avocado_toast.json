@@ -1,11 +1,11 @@
 {
-  "name": "아보카도 토스트",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:avocado_toast",
-  "category": "croptopia:snacks",
+  "name": "아보카도 토스트",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_avocado_toast",
+      "recipe": "croptopia:avocado_toast",
       "text": "아보카도 토스트 레시피"
     }
   ]

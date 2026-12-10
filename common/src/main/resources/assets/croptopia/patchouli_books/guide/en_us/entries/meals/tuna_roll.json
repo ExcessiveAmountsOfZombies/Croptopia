@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/fish_and_seafood",
+  "icon": "croptopia:tuna_roll",
+  "name": "Tuna Roll",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tuna_roll"
+    }
+  ]
+}

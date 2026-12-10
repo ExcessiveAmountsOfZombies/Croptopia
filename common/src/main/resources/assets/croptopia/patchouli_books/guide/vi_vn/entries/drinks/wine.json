@@ -1,7 +1,7 @@
 {
-  "name": "Rượu vang",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:wine",
-  "category": "croptopia:drinks",
+  "name": "Rượu vang",
   "pages": [
     {
       "type": "patchouli:crafting",

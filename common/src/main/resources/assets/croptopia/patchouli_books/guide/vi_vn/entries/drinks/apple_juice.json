@@ -1,7 +1,7 @@
 {
-  "name": "Nước ép táo",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:apple_juice",
-  "category": "croptopia:drinks",
+  "name": "Nước ép táo",
   "pages": [
     {
       "type": "patchouli:crafting",

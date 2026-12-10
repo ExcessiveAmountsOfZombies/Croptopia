@@ -1,7 +1,7 @@
 {
-  "name": "반죽",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:dough",
-  "category": "croptopia:ingredients",
+  "name": "반죽",
   "pages": [
     {
       "type": "patchouli:crafting",

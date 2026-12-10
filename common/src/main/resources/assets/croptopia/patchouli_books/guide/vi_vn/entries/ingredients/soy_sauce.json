@@ -1,7 +1,7 @@
 {
-  "name": "Xì dầu",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:soy_sauce",
-  "category": "croptopia:ingredients",
+  "name": "Xì dầu",
   "pages": [
     {
       "type": "patchouli:crafting",

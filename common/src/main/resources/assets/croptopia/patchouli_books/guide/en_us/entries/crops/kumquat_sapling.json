@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:kumquat_sapling",
+  "name": "Kumquat Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kumquat_sapling"
+    }
+  ]
+}

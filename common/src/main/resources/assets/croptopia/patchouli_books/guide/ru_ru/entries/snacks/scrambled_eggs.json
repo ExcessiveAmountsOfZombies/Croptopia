@@ -1,7 +1,7 @@
 {
-  "name": "Яичница-болтунья",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:scrambled_eggs",
-  "category": "croptopia:snacks",
+  "name": "Яичница-болтунья",
   "pages": [
     {
       "type": "patchouli:crafting",

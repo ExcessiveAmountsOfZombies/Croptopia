@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:cornish_pasty",
+  "name": "Корнуоль. пиріжок",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cornish_pasty",
+      "text": "Рецепт корнуольського пиріжка."
+    }
+  ]
+}

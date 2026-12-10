@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:crops",
+  "description": "",
+  "icon": "croptopia:apple_sapling",
+  "name": "Saplings",
+  "sortnum": 1
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Gà sốt chanh",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:lemon_chicken",
-  "category": "croptopia:meals",
+  "name": "Gà sốt chanh",
   "pages": [
     {
       "type": "patchouli:crafting",

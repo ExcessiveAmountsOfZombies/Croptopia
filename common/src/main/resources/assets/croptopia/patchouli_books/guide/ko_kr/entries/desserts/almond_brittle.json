@@ -1,7 +1,7 @@
 {
-  "name": "아몬드 브리틀",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:almond_brittle",
-  "category": "croptopia:desserts",
+  "name": "아몬드 브리틀",
   "pages": [
     {
       "type": "patchouli:crafting",

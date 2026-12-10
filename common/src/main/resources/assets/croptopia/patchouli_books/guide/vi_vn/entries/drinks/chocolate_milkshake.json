@@ -1,7 +1,7 @@
 {
-  "name": "Sữa lắc sô cô la",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:chocolate_milkshake",
-  "category": "croptopia:drinks",
+  "name": "Sữa lắc sô cô la",
   "pages": [
     {
       "type": "patchouli:crafting",

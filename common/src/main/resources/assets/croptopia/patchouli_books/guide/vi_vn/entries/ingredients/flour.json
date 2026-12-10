@@ -1,7 +1,7 @@
 {
-  "name": "Bột mì",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:flour",
-  "category": "croptopia:ingredients",
+  "name": "Bột mì",
   "pages": [
     {
       "type": "patchouli:crafting",

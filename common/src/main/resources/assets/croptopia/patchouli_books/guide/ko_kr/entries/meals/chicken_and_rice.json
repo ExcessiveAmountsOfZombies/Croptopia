@@ -1,7 +1,7 @@
 {
-  "name": "치킨 라이스",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_rice",
-  "category": "croptopia:meals",
+  "name": "치킨 라이스",
   "pages": [
     {
       "type": "patchouli:crafting",

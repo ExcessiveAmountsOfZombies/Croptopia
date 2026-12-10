@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:saucy_chips",
+  "name": "Чипси із соусом",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:saucy_chips",
+      "text": "Рецепт приготування чипсів з дипом або соусом."
+    }
+  ]
+}

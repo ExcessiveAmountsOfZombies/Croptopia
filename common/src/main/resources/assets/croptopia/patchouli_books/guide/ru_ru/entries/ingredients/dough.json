@@ -1,7 +1,7 @@
 {
-  "name": "Тесто",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:dough",
-  "category": "croptopia:ingredients",
+  "name": "Тесто",
   "pages": [
     {
       "type": "patchouli:crafting",

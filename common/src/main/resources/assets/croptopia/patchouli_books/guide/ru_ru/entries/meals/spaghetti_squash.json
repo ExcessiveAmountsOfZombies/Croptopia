@@ -1,7 +1,7 @@
 {
-  "name": "Тыква-спагетти",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:spaghetti_squash",
-  "category": "croptopia:meals",
+  "name": "Тыква-спагетти",
   "pages": [
     {
       "type": "patchouli:crafting",

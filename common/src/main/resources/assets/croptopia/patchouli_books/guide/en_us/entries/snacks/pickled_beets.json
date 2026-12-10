@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:pickled_beets",
+  "name": "Pickled Beets",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pickled_beets"
+    }
+  ]
+}

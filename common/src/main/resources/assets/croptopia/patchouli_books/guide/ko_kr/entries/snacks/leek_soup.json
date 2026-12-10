@@ -1,7 +1,7 @@
 {
-  "name": "리크 수프",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:leek_soup",
-  "category": "croptopia:snacks",
+  "name": "리크 수프",
   "pages": [
     {
       "type": "patchouli:crafting",

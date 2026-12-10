@@ -1,7 +1,7 @@
 {
-  "name": "브라우니",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:brownies",
-  "category": "croptopia:desserts",
+  "name": "브라우니",
   "pages": [
     {
       "type": "patchouli:crafting",

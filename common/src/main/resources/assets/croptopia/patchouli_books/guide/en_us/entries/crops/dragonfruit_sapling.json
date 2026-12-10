@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:dragonfruit_sapling",
+  "name": "Dragon Fruit Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:dragonfruit_sapling"
+    }
+  ]
+}

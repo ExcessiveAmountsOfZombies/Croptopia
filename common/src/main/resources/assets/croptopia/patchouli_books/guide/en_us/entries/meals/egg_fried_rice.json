@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:egg_fried_rice",
+  "name": "Egg Fried Rice",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:egg_fried_rice"
+    }
+  ]
+}

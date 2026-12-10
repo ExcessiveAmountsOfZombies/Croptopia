@@ -1,7 +1,7 @@
 {
-  "name": "Sữa đậu nành",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:soy_milk",
-  "category": "croptopia:drinks",
+  "name": "Sữa đậu nành",
   "pages": [
     {
       "type": "patchouli:crafting",

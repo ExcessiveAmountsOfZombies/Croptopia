@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:sweet_crepes",
+  "name": "Sweet Crêpes",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sweet_crepes"
+    }
+  ]
+}

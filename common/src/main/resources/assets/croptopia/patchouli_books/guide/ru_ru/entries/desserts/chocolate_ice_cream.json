@@ -1,11 +1,11 @@
 {
-  "name": "Шоколадное мороженное",
+  "category": "croptopia:desserts/frozen_desserts",
   "icon": "croptopia:chocolate_ice_cream",
-  "category": "croptopia:desserts",
+  "name": "Шоколадное мороженное",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_chocolate_ice_cream",
+      "recipe": "croptopia:chocolate_ice_cream",
       "text": "Рецепт Шоколадного мороженого."
     }
   ]

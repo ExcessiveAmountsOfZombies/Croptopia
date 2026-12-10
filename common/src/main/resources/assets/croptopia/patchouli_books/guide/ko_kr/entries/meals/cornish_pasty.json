@@ -1,11 +1,11 @@
 {
-  "name": "옥수수 파스티",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cornish_pasty",
-  "category": "croptopia:meals",
+  "name": "옥수수 파스티",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_cornish_pasty",
+      "recipe": "croptopia:cornish_pasty",
       "text": "옥수수 파스티 레시피"
     }
   ]

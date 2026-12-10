@@ -1,7 +1,7 @@
 {
-  "name": "Коктейль из кудрявой капусты",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:kale_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Коктейль из кудрявой капусты",
   "pages": [
     {
       "type": "patchouli:crafting",

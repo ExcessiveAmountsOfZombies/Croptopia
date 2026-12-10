@@ -1,12 +1,16 @@
 {
-  "name": "밥",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:beef_jerky",
-  "category": "croptopia:snacks",
+  "name": "밥",
   "pages": [
     {
       "type": "patchouli:crafting",
       "recipe": "croptopia:steamed_rice",
       "text": "밥 레시피"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_jerky"
     }
   ]
 }

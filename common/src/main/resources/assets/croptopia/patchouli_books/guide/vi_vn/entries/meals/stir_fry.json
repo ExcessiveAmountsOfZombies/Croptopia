@@ -1,11 +1,11 @@
 {
-  "name": "Món xào",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:stir_fry",
-  "category": "croptopia:meals",
+  "name": "Món xào",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_stir_fry",
+      "recipe": "croptopia:stir_fry",
       "text": "Công thức"
     }
   ]

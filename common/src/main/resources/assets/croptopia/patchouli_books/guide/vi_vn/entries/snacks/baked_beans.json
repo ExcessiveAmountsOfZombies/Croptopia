@@ -1,12 +1,20 @@
 {
-  "name": "Đậu hầm",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:baked_beans",
-  "category": "croptopia:snacks",
+  "name": "Đậu hầm",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_beans_from_blackbean",
       "text": "Công thức làm đậu hầm."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:baked_beans"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_beans_from_smoking_blackbean"
     }
   ]
 }

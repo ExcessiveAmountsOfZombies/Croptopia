@@ -1,7 +1,7 @@
 {
-  "name": "BLT Sandwich",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:blt",
-  "category": "croptopia:meals",
+  "name": "BLT Sandwich",
   "pages": [
     {
       "type": "patchouli:crafting",

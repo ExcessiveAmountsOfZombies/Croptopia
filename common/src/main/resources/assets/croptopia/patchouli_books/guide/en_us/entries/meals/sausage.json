@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:sausage",
+  "name": "Sausage",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sausage"
+    }
+  ]
+}

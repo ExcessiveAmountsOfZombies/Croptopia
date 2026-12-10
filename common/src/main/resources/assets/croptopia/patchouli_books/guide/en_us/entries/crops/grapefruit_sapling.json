@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:grapefruit_sapling",
+  "name": "Grapefruit Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grapefruit_sapling"
+    }
+  ]
+}

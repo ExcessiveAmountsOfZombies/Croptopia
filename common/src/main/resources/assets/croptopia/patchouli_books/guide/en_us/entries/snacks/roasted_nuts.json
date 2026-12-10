@@ -1,12 +1,20 @@
 {
-  "name": "Roasted Nuts",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:roasted_nuts",
-  "category": "croptopia:snacks",
+  "name": "Roasted Nuts",
   "pages": [
     {
       "type": "patchouli:smelting",
-      "recipe": "croptopia:roasted_nuts",
+      "recipe": "croptopia:roasted_nuts_from_smelting",
       "text": "Recipe for making roasted nuts."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:roasted_nuts_from_campfirecooking"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:roasted_nuts_from_smoking"
     }
   ]
 }

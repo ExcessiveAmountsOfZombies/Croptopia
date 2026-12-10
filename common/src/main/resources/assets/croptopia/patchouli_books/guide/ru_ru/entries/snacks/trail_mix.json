@@ -1,7 +1,7 @@
 {
-  "name": "Смесь сухофруктов и орехов",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:trail_mix",
-  "category": "croptopia:snacks",
+  "name": "Смесь сухофруктов и орехов",
   "pages": [
     {
       "type": "patchouli:crafting",

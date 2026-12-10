@@ -1,7 +1,7 @@
 {
-  "name": "초밥",
+  "category": "croptopia:meals/fish_and_seafood",
   "icon": "croptopia:sushi",
-  "category": "croptopia:meals",
+  "name": "초밥",
   "pages": [
     {
       "type": "patchouli:crafting",

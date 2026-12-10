@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:nutty_cookie",
+  "name": "Горіхове печиво",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nutty_cookie",
+      "text": "Рецепт горіхового печива."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:quesadilla",
+  "name": "Кесадилья",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:quesadilla",
+      "text": "Рецепт кесадильї."
+    }
+  ]
+}

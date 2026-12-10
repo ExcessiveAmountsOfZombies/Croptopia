@@ -1,7 +1,7 @@
 {
-  "name": "Yam Jam",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:yam_jam",
-  "category": "croptopia:desserts",
+  "name": "Yam Jam",
   "pages": [
     {
       "type": "patchouli:crafting",

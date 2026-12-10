@@ -1,7 +1,7 @@
 {
-  "name": "Банановый ореховый хлеб",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:banana_nut_bread",
-  "category": "croptopia:desserts",
+  "name": "Банановый ореховый хлеб",
   "pages": [
     {
       "type": "patchouli:crafting",

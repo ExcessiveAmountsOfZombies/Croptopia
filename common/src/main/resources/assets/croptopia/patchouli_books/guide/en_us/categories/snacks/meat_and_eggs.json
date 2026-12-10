@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:snacks",
+  "description": "",
+  "icon": "croptopia:scrambled_eggs",
+  "name": "Meat & Eggs",
+  "sortnum": 0
+}

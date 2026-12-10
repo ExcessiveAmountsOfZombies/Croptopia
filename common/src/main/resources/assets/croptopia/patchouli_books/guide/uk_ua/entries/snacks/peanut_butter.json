@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/fruit_and_nuts",
+  "icon": "croptopia:peanut_butter",
+  "name": "Арахісове масло",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:peanut_butter",
+      "text": "Рецепт приготування арахісового масла."
+    }
+  ]
+}

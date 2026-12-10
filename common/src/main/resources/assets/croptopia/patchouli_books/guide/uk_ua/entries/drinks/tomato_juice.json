@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:tomato_juice",
+  "name": "Томатний сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tomato_juice",
+      "text": "Рецепт томатного соку."
+    }
+  ]
+}

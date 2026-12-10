@@ -1,7 +1,7 @@
 {
-  "name": "Đậu phụ và Bánh bao",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:tofu_and_dumplings",
-  "category": "croptopia:meals",
+  "name": "Đậu phụ và Bánh bao",
   "pages": [
     {
       "type": "patchouli:crafting",

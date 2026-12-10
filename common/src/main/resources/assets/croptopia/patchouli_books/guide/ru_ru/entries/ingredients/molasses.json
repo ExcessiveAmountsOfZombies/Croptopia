@@ -1,12 +1,20 @@
 {
-  "name": "Патока",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:molasses",
-  "category": "croptopia:ingredients",
+  "name": "Патока",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:molasses_from_sugar_cane",
       "text": "Рецепт Патоки."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:molasses"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:molasses_from_smoking_sugar_cane"
     }
   ]
 }

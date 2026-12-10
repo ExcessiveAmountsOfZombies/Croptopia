@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:tres_leche_cake",
+  "name": "Торт «Три молока»",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tres_leche_cake",
+      "text": "Рецепту торта «Три молока»."
+    }
+  ]
+}

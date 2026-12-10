@@ -1,7 +1,7 @@
 {
-  "name": "Bơ",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:butter",
-  "category": "croptopia:ingredients",
+  "name": "Bơ",
   "pages": [
     {
       "type": "patchouli:crafting",

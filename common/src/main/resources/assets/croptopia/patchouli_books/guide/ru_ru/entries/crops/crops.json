@@ -1,11 +1,15 @@
 {
-  "name": "Растения",
+  "category": "croptopia:crops/seeds",
   "icon": "croptopia:eggplant_seed",
-  "category": "croptopia:crops",
+  "name": "Растения",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "По всему миру вы можете встретить разнообразные культуры. Появление растений привязано к биому. С версии 2.0.0 их генерация определяется дата-паком с названиями биомов. Если хотите добавить модовый биом в него - свяжитесь со мной на Github."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eggplant_seed"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:strawberry_ice_cream",
+  "name": "Strawberry Ice Cream",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:strawberry_ice_cream"
+    }
+  ]
+}

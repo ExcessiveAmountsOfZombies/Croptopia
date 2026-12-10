@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/wood_and_wild_plants",
+  "icon": "croptopia:stripped_cinnamon_wood",
+  "name": "Stripped Cinnamon Wood",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:stripped_cinnamon_wood"
+    }
+  ]
+}

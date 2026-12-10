@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:snicker_doodle",
+  "name": "Печиво з корицею",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:snicker_doodle",
+      "text": "Рецепт печива з корицею. (У розробці)"
+    }
+  ]
+}

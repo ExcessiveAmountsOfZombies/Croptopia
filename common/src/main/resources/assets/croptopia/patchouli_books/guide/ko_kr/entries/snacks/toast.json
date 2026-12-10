@@ -1,12 +1,20 @@
 {
-  "name": "토스트",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast",
-  "category": "croptopia:snacks",
+  "name": "토스트",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:toast_from_bread",
       "text": "토스트 레시피"
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:toast"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:toast_from_smoking_bread"
     }
   ]
 }

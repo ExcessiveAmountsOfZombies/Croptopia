@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:desserts",
+  "description": "",
+  "icon": "croptopia:vanilla_ice_cream",
+  "name": "Frozen Desserts",
+  "sortnum": 2
+}

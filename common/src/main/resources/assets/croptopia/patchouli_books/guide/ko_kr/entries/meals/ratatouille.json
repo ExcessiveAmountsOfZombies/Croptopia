@@ -1,11 +1,11 @@
 {
-  "name": "라따뚜이",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:ratatouille",
-  "category": "croptopia:meals",
+  "name": "라따뚜이",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_ratatouille",
+      "recipe": "croptopia:ratatouille",
       "text": "\"라따뚜이, 오늘은 뭐 만들지?\""
     }
   ]

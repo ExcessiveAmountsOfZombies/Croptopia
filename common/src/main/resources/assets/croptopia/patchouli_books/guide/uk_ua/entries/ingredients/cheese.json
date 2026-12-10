@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/dairy",
+  "icon": "croptopia:cheese",
+  "name": "Сир",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheese",
+      "text": "Рецепт сиру."
+    }
+  ]
+}

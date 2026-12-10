@@ -1,7 +1,7 @@
 {
-  "name": "Soy Sauce",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:soy_sauce",
-  "category": "croptopia:ingredients",
+  "name": "Soy Sauce",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:sticky_toffee_pudding",
+  "name": "Липкий ірисовий п.",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sticky_toffee_pudding",
+      "text": "Рецепт липкого ірисового пудинга."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Nước ép cà chua",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:tomato_juice",
-  "category": "croptopia:drinks",
+  "name": "Nước ép cà chua",
   "pages": [
     {
       "type": "patchouli:crafting",

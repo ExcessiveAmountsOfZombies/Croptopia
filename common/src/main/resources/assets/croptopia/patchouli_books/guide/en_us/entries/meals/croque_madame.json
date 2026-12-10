@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:croque_madame",
+  "name": "Croque Madame",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:croque_madame"
+    }
+  ]
+}

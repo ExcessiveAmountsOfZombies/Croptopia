@@ -1,7 +1,7 @@
 {
-  "name": "Knife",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:knife",
-  "category": "croptopia:utensils",
+  "name": "Knife",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:drinks",
+  "description": "",
+  "icon": "croptopia:beer",
+  "name": "Brewing",
+  "sortnum": 3
+}

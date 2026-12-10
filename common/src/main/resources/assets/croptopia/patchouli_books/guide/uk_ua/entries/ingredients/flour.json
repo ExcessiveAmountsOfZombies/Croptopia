@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/baking_staples",
+  "icon": "croptopia:flour",
+  "name": "Борошно",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:flour",
+      "text": "Рецепт борошна."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Лапша",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:noodle",
-  "category": "croptopia:ingredients",
+  "name": "Лапша",
   "pages": [
     {
       "type": "patchouli:crafting",

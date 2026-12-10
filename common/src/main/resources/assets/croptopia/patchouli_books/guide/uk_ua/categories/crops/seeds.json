@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:crops",
+  "description": "",
+  "icon": "croptopia:eggplant_seed",
+  "name": "Seeds",
+  "sortnum": 0
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Чипсы",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:potato_chips",
-  "category": "croptopia:snacks",
+  "name": "Чипсы",
   "pages": [
     {
       "type": "patchouli:crafting",

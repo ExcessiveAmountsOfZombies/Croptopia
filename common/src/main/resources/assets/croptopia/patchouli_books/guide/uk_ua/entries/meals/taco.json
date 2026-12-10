@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:taco",
+  "name": "Тако",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:taco",
+      "text": "Рецепт тако."
+    }
+  ]
+}

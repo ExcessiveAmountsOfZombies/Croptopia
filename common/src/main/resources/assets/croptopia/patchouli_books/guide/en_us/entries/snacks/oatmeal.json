@@ -1,7 +1,7 @@
 {
-  "name": "Oatmeal",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:oatmeal",
-  "category": "croptopia:snacks",
+  "name": "Oatmeal",
   "pages": [
     {
       "type": "patchouli:crafting",

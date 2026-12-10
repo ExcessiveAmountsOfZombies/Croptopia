@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/fruit_and_nuts",
+  "icon": "croptopia:nougat",
+  "name": "Нуга",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nougat",
+      "text": "Рецепт приготування нуги."
+    }
+  ]
+}

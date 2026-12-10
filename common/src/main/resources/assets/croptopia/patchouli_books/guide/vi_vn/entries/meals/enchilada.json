@@ -1,7 +1,7 @@
 {
-  "name": "Bánh ngô cuộn phủ sốt",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:enchilada",
-  "category": "croptopia:meals",
+  "name": "Bánh ngô cuộn phủ sốt",
   "pages": [
     {
       "type": "patchouli:crafting",

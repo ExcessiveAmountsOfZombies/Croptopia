@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:snacks",
+  "description": "",
+  "icon": "croptopia:trail_mix",
+  "name": "Fruit & Nuts",
+  "sortnum": 3
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Lạp xưởng",
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
   "icon": "croptopia:pepperoni",
-  "category": "croptopia:ingredients",
+  "name": "Lạp xưởng",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:soy_milk",
+  "name": "Соєве молоко",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:soy_milk",
+      "text": "Рецепт соєвого молока."
+    }
+  ]
+}

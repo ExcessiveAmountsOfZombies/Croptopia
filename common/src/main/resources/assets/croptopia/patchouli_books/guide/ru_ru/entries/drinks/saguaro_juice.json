@@ -1,7 +1,7 @@
 {
-  "name": "Сок из цереуса",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:saguaro_juice",
-  "category": "croptopia:drinks",
+  "name": "Сок из цереуса",
   "pages": [
     {
       "type": "patchouli:crafting",

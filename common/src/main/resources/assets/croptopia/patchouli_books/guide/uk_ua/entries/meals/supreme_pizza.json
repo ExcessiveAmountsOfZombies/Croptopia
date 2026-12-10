@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:supreme_pizza",
+  "name": "Велика піца",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:supreme_pizza",
+      "text": "Рецепт великої піци."
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "name": "Запечённый баклажан",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:grilled_eggplant",
-  "category": "croptopia:meals",
+  "name": "Запечённый баклажан",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_grilled_eggplant",
+      "recipe": "croptopia:grilled_eggplant",
       "text": "Рецепт Запечённого баклажана."
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "닭 만두",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_dumplings",
-  "category": "croptopia:meals",
+  "name": "닭 만두",
   "pages": [
     {
       "type": "patchouli:crafting",

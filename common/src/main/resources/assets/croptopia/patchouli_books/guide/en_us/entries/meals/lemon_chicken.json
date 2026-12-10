@@ -1,7 +1,7 @@
 {
-  "name": "Lemon Chicken",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:lemon_chicken",
-  "category": "croptopia:meals",
+  "name": "Lemon Chicken",
   "pages": [
     {
       "type": "patchouli:crafting",

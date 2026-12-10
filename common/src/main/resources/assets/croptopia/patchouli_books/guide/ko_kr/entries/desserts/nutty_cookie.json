@@ -1,7 +1,7 @@
 {
-  "name": "견과류 쿠키",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:nutty_cookie",
-  "category": "croptopia:desserts",
+  "name": "견과류 쿠키",
   "pages": [
     {
       "type": "patchouli:crafting",

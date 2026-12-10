@@ -1,7 +1,7 @@
 {
-  "name": "Saucy Chips",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:saucy_chips",
-  "category": "croptopia:snacks",
+  "name": "Saucy Chips",
   "pages": [
     {
       "type": "patchouli:crafting",

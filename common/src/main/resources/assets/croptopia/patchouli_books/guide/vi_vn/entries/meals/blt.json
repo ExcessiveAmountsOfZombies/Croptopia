@@ -1,7 +1,7 @@
 {
-  "name": "Bánh kẹp cà chua rau diếp và thịt xông khói",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:blt",
-  "category": "croptopia:meals",
+  "name": "Bánh kẹp cà chua rau diếp và thịt xông khói",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:sweetpotato_seed",
+  "name": "Sweet Potato Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sweetpotato_seed"
+    }
+  ]
+}

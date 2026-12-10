@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/fish_and_seafood",
+  "icon": "croptopia:steamed_clams",
+  "name": "Steamed Clams",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_clams"
+    }
+  ]
+}

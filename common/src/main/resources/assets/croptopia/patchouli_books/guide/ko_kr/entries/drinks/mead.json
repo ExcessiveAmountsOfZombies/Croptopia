@@ -1,7 +1,7 @@
 {
-  "name": "벌꿀주",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:mead",
-  "category": "croptopia:drinks",
+  "name": "벌꿀주",
   "pages": [
     {
       "type": "patchouli:crafting",

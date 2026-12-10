@@ -1,7 +1,7 @@
 {
-  "name": "Mứt",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:grape_jam",
-  "category": "croptopia:ingredients",
+  "name": "Mứt",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,11 +1,11 @@
 {
-  "name": "Toast Sandwich",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:toast_sandwich",
-  "category": "croptopia:meals",
+  "name": "Toast Sandwich",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_toast_sandwich",
+      "recipe": "croptopia:toast_sandwich",
       "text": "Recipe"
     }
   ]

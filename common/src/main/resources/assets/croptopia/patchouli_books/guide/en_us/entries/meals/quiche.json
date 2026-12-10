@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:quiche",
+  "name": "Quiche",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:quiche"
+    }
+  ]
+}

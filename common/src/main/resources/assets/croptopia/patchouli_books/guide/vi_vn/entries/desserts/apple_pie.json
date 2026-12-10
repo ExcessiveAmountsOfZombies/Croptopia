@@ -1,7 +1,7 @@
 {
-  "name": "Bánh táo",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:apple_pie",
-  "category": "croptopia:desserts",
+  "name": "Bánh táo",
   "pages": [
     {
       "type": "patchouli:crafting",

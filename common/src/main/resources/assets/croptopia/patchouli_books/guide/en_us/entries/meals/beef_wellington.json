@@ -1,11 +1,11 @@
 {
-  "name": "Beef Wellington",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_wellington",
-  "category": "croptopia:meals",
+  "name": "Beef Wellington",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_wellington",
+      "recipe": "croptopia:beef_wellington",
       "text": "Recipe for beef wellington."
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "하와이안 피자",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:pineapple_pepperoni_pizza",
-  "category": "croptopia:meals",
+  "name": "하와이안 피자",
   "pages": [
     {
       "type": "patchouli:crafting",

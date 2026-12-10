@@ -1,7 +1,7 @@
 {
-  "name": "치즈",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:cheese",
-  "category": "croptopia:ingredients",
+  "name": "치즈",
   "pages": [
     {
       "type": "patchouli:crafting",

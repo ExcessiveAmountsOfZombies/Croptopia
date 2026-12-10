@@ -1,7 +1,7 @@
 {
-  "name": "Овсяное печенье с изюмом",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:raisin_oatmeal_cookie",
-  "category": "croptopia:desserts",
+  "name": "Овсяное печенье с изюмом",
   "pages": [
     {
       "type": "patchouli:crafting",

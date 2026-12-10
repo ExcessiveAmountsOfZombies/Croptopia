@@ -1,12 +1,20 @@
 {
-  "name": "구운 견과류",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:roasted_nuts",
-  "category": "croptopia:snacks",
+  "name": "구운 견과류",
   "pages": [
     {
       "type": "patchouli:smelting",
-      "recipe": "croptopia:roasted_nuts",
+      "recipe": "croptopia:roasted_nuts_from_smelting",
       "text": "구운 견과류 레시피"
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:roasted_nuts_from_campfirecooking"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:roasted_nuts_from_smoking"
     }
   ]
 }

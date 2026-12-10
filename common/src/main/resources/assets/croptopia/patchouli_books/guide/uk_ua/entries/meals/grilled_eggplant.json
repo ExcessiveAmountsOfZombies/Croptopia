@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:grilled_eggplant",
+  "name": "Грильований баклаж.",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grilled_eggplant",
+      "text": "Рецепт грильованого баклажану."
+    }
+  ]
+}

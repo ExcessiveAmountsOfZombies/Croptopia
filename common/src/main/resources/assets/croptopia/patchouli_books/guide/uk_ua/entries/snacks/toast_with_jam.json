@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:toast_with_jam",
+  "name": "Тост із джемом",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:toast_with_jam",
+      "text": "Рецепт приготування тосту з джемом на ньому."
+    }
+  ]
+}

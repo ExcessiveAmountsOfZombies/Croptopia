@@ -1,7 +1,7 @@
 {
-  "name": "Тако",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:taco",
-  "category": "croptopia:meals",
+  "name": "Тако",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Artichoke Dip",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:artichoke_dip",
-  "category": "croptopia:ingredients",
+  "name": "Artichoke Dip",
   "pages": [
     {
       "type": "patchouli:crafting",

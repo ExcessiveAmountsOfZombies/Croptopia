@@ -1,11 +1,19 @@
 {
-  "name": "Соль",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:salt",
-  "category": "croptopia:ingredients",
+  "name": "Соль",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "Соль обычно встречается в Реках всех видов. На вид как белая версия песка."
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:salt_from_smoking_water_bottle"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:salt_from_water_bottle"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:banana_cream_pie",
+  "name": "Банан. крем-пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:banana_cream_pie",
+      "text": "Рецепт бананового крем-пирога."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "간장",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:soy_sauce",
-  "category": "croptopia:ingredients",
+  "name": "간장",
   "pages": [
     {
       "type": "patchouli:crafting",

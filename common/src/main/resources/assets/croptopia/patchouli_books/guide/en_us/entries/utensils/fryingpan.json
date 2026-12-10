@@ -1,7 +1,7 @@
 {
-  "name": "Cooking Pot",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:cooking_pot",
-  "category": "croptopia:utensils",
+  "name": "Cooking Pot",
   "pages": [
     {
       "type": "patchouli:crafting",

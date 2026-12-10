@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:meals",
+  "description": "",
+  "icon": "croptopia:teriyaki_chicken",
+  "name": "Poultry & Eggs",
+  "sortnum": 1
+}

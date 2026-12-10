@@ -1,7 +1,7 @@
 {
-  "name": "Кесадилья",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:quesadilla",
-  "category": "croptopia:meals",
+  "name": "Кесадилья",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:ajvar_toast",
+  "name": "Тост з айваром",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ajvar_toast",
+      "text": "Рецепт приготування тосту з айваром."
+    }
+  ]
+}

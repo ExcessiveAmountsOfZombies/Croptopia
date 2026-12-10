@@ -1,11 +1,11 @@
 {
-  "name": "Говядина стир-фрай",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_stir_fry",
-  "category": "croptopia:meals",
+  "name": "Говядина стир-фрай",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_stir_fry",
+      "recipe": "croptopia:beef_stir_fry",
       "text": "Рецепт Говядины стир-фрай"
     }
   ]

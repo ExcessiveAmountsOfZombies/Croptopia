@@ -1,11 +1,11 @@
 {
-  "name": "Bánh tart cổ điển",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:treacle_tart",
-  "category": "croptopia:desserts",
+  "name": "Bánh tart cổ điển",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_treacle_tart",
+      "recipe": "croptopia:treacle_tart",
       "text": "Công thức làm bánh tart cổ điển."
     }
   ]

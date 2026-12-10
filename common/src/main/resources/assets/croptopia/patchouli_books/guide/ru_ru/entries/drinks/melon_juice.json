@@ -1,7 +1,7 @@
 {
-  "name": "Арбузный сок",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:melon_juice",
-  "category": "croptopia:drinks",
+  "name": "Арбузный сок",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,20 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:baked_sweet_potato",
+  "name": "Запечений батат",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:baked_sweet_potato_from_sweetpotato",
+      "text": "Рецепт запеченого батату."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:baked_sweet_potato"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_sweet_potato_from_smoking_sweetpotato"
+    }
+  ]
+}

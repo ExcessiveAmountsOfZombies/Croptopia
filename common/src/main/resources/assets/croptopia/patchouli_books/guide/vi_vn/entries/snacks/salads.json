@@ -1,7 +1,7 @@
 {
-  "name": "Rau trộn",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:cucumber_salad",
-  "category": "croptopia:snacks",
+  "name": "Rau trộn",
   "pages": [
     {
       "type": "patchouli:crafting",

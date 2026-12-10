@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:tofu_and_dumplings",
+  "name": "Тофу з дамплінґами",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tofu_and_dumplings",
+      "text": "Рецепт тофу з дамплінґами."
+    }
+  ]
+}

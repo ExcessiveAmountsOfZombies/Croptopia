@@ -1,7 +1,7 @@
 {
-  "name": "Cục bột",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:dough",
-  "category": "croptopia:ingredients",
+  "name": "Cục bột",
   "pages": [
     {
       "type": "patchouli:crafting",

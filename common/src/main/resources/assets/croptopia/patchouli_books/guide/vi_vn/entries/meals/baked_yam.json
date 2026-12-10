@@ -1,12 +1,16 @@
 {
-  "name": "Khoai lang nướng",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:baked_yam",
-  "category": "croptopia:meals",
+  "name": "Khoai lang nướng",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_yam_from_yam",
       "text": "Công thức"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_yam_from_smoking_yam"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "name": "차",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:tea",
-  "category": "croptopia:drinks",
+  "name": "차",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_tea",
+      "recipe": "croptopia:tea",
       "text": "차 레시피"
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:rutabaga_seed",
+  "name": "Rutabaga Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rutabaga_seed"
+    }
+  ]
+}

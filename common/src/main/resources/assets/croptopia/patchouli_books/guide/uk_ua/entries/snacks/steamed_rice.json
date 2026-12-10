@@ -1,0 +1,16 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:beef_jerky",
+  "name": "Парований рис",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_rice",
+      "text": "Рецепт приготування парованого рису."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_jerky"
+    }
+  ]
+}

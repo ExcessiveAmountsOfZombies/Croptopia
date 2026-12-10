@@ -1,7 +1,7 @@
 {
-  "name": "Sinh tố dâu tây",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:strawberry_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Sinh tố dâu tây",
   "pages": [
     {
       "type": "patchouli:crafting",

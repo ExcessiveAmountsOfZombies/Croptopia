@@ -1,11 +1,11 @@
 {
-  "name": "Grilled Eggplant",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:grilled_eggplant",
-  "category": "croptopia:meals",
+  "name": "Grilled Eggplant",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_grilled_eggplant",
+      "recipe": "croptopia:grilled_eggplant",
       "text": "Recipe"
     }
   ]

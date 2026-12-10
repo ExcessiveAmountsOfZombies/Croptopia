@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:apple_pie",
+  "name": "Яблучний пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_pie",
+      "text": "Рецепт яблучного пирога."
+    }
+  ]
+}

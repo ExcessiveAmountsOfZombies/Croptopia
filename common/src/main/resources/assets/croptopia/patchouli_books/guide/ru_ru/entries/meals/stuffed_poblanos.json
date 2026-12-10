@@ -1,7 +1,7 @@
 {
-  "name": "Фаршированный перец-паблано",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:stuffed_poblanos",
-  "category": "croptopia:meals",
+  "name": "Фаршированный перец-паблано",
   "pages": [
     {
       "type": "patchouli:crafting",

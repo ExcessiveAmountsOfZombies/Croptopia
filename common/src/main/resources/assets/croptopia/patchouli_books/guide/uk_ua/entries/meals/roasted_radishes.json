@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:roasted_radishes",
+  "name": "Смажений редис",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_radishes",
+      "text": "Рецепт смаженого редису."
+    }
+  ]
+}

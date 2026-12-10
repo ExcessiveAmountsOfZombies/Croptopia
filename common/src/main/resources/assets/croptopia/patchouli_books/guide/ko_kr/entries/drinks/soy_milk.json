@@ -1,7 +1,7 @@
 {
-  "name": "두유",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:soy_milk",
-  "category": "croptopia:drinks",
+  "name": "두유",
   "pages": [
     {
       "type": "patchouli:crafting",

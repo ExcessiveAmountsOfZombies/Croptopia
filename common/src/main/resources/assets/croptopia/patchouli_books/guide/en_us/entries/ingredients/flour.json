@@ -1,7 +1,7 @@
 {
-  "name": "Flour",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:flour",
-  "category": "croptopia:ingredients",
+  "name": "Flour",
   "pages": [
     {
       "type": "patchouli:crafting",

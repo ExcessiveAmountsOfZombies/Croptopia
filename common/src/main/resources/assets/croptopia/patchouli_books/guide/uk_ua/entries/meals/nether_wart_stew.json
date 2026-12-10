@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:nether_wart_stew",
+  "name": "Рагу з нез. наросту",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nether_wart_stew",
+      "text": "Рецепт рагу з незерського наросту.",
+      "title": "Рагу з незер. наросту"
+    }
+  ]
+}

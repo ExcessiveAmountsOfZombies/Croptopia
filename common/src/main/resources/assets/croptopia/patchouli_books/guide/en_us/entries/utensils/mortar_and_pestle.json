@@ -1,7 +1,7 @@
 {
-  "name": "Mortar and Pestle",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:mortar_and_pestle",
-  "category": "croptopia:utensils",
+  "name": "Mortar and Pestle",
   "pages": [
     {
       "type": "patchouli:crafting",

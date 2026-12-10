@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:enchilada",
+  "name": "Енчилада",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:enchilada",
+      "text": "Рецепт енчилади."
+    }
+  ]
+}

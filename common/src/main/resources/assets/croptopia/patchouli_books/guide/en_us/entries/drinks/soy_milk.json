@@ -1,7 +1,7 @@
 {
-  "name": "Soy Milk",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:soy_milk",
-  "category": "croptopia:drinks",
+  "name": "Soy Milk",
   "pages": [
     {
       "type": "patchouli:crafting",

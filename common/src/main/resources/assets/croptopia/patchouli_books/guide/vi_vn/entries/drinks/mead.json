@@ -1,7 +1,7 @@
 {
-  "name": "Rượu mật ong",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:mead",
-  "category": "croptopia:drinks",
+  "name": "Rượu mật ong",
   "pages": [
     {
       "type": "patchouli:crafting",

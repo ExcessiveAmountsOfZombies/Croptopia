@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:meals",
+  "description": "",
+  "icon": "croptopia:beef_stew",
+  "name": "Meat",
+  "sortnum": 0
+}

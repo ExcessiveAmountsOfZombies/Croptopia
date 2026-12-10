@@ -1,11 +1,11 @@
 {
-  "name": "Тушёная говядина",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_stew",
-  "category": "croptopia:meals",
+  "name": "Тушёная говядина",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_stew",
+      "recipe": "croptopia:beef_stew",
       "text": "Рецепт Тушёной говядины."
     }
   ]

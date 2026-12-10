@@ -1,7 +1,7 @@
 {
-  "name": "Candy Corn",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:candy_corn",
-  "category": "croptopia:desserts",
+  "name": "Candy Corn",
   "pages": [
     {
       "type": "patchouli:crafting",

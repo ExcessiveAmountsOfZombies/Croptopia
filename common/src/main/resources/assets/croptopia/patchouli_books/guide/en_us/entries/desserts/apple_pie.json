@@ -1,7 +1,7 @@
 {
-  "name": "Apple Pie",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:apple_pie",
-  "category": "croptopia:desserts",
+  "name": "Apple Pie",
   "pages": [
     {
       "type": "patchouli:crafting",

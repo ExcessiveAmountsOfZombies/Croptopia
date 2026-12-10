@@ -1,7 +1,7 @@
 {
-  "name": "Supreme Pizza",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:supreme_pizza",
-  "category": "croptopia:meals",
+  "name": "Supreme Pizza",
   "pages": [
     {
       "type": "patchouli:crafting",

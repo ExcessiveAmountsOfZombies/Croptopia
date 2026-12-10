@@ -1,7 +1,7 @@
 {
-  "name": "Миндальный грильяж",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:almond_brittle",
-  "category": "croptopia:desserts",
+  "name": "Миндальный грильяж",
   "pages": [
     {
       "type": "patchouli:crafting",

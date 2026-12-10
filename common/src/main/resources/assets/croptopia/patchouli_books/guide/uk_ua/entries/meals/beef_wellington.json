@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:beef_wellington",
+  "name": "Біф Веллінгтон",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_wellington",
+      "text": "Рецепт біф Веллінгтона."
+    }
+  ]
+}

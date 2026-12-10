@@ -1,7 +1,7 @@
 {
-  "name": "토마토 주스",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:tomato_juice",
-  "category": "croptopia:drinks",
+  "name": "토마토 주스",
   "pages": [
     {
       "type": "patchouli:crafting",

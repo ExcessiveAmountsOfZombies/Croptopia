@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:hamburger",
+  "name": "Гамбуржець",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:hamburger",
+      "text": "Рецепт гамбуржця."
+    }
+  ]
+}

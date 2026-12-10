@@ -1,7 +1,7 @@
 {
-  "name": "Варенье",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:grape_jam",
-  "category": "croptopia:ingredients",
+  "name": "Варенье",
   "pages": [
     {
       "type": "patchouli:crafting",

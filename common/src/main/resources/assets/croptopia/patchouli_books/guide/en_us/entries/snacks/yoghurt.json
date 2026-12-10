@@ -1,7 +1,7 @@
 {
-  "name": "Yoghurt",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:yoghurt",
-  "category": "croptopia:snacks",
+  "name": "Yoghurt",
   "pages": [
     {
       "type": "patchouli:crafting",

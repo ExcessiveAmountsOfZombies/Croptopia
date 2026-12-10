@@ -1,12 +1,20 @@
 {
-  "name": "Caramen",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:caramel",
-  "category": "croptopia:ingredients",
+  "name": "Caramen",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:caramel_from_sugar",
       "text": "Công thức làm caramen."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:caramel"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:caramel_from_smoking_sugar"
     }
   ]
 }

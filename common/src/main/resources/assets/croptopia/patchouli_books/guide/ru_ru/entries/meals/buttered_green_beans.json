@@ -1,11 +1,11 @@
 {
-  "name": "Зелёная фасоль с маслом",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:buttered_green_beans",
-  "category": "croptopia:meals",
+  "name": "Зелёная фасоль с маслом",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_buttered_green_beans",
+      "recipe": "croptopia:buttered_green_beans",
       "text": "Рецепт Зелёной фасоли с маслом."
     }
   ]

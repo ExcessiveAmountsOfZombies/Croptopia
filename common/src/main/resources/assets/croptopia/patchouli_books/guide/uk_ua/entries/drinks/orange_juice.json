@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:orange_juice",
+  "name": "Апельсиновий сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:orange_juice",
+      "text": "Рецепт апельсинового соку."
+    }
+  ]
+}

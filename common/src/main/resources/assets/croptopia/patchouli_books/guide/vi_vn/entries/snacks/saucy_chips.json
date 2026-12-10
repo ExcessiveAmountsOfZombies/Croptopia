@@ -1,7 +1,7 @@
 {
-  "name": "Sốt khoai tây",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:saucy_chips",
-  "category": "croptopia:snacks",
+  "name": "Sốt khoai tây",
   "pages": [
     {
       "type": "patchouli:crafting",

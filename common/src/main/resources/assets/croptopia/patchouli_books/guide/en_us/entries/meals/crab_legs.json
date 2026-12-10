@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/fish_and_seafood",
+  "icon": "croptopia:crab_legs",
+  "name": "Crab Legs",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:crab_legs"
+    }
+  ]
+}

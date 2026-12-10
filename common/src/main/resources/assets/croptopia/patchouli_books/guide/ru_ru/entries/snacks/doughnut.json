@@ -1,7 +1,7 @@
 {
-  "name": "Пончик",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:doughnut",
-  "category": "croptopia:snacks",
+  "name": "Пончик",
   "pages": [
     {
       "type": "patchouli:crafting",

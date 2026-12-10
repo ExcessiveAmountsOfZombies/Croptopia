@@ -1,7 +1,7 @@
 {
-  "name": "Kẹo hạnh phúc",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:nougat",
-  "category": "croptopia:snacks",
+  "name": "Kẹo hạnh phúc",
   "pages": [
     {
       "type": "patchouli:crafting",

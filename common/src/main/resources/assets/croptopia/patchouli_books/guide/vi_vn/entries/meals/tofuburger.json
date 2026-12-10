@@ -1,7 +1,7 @@
 {
-  "name": "Bánh burger chay",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:tofuburger",
-  "category": "croptopia:meals",
+  "name": "Bánh burger chay",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Луковые кольца",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:onion_rings",
-  "category": "croptopia:snacks",
+  "name": "Луковые кольца",
   "pages": [
     {
       "type": "patchouli:crafting",

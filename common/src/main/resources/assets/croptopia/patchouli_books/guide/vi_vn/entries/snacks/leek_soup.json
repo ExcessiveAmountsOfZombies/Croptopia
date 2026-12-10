@@ -1,7 +1,7 @@
 {
-  "name": "Súp tỏi tây",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:leek_soup",
-  "category": "croptopia:snacks",
+  "name": "Súp tỏi tây",
   "pages": [
     {
       "type": "patchouli:crafting",

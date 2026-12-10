@@ -1,7 +1,7 @@
 {
-  "name": "Соевый соус",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:soy_sauce",
-  "category": "croptopia:ingredients",
+  "name": "Соевый соус",
   "pages": [
     {
       "type": "patchouli:crafting",

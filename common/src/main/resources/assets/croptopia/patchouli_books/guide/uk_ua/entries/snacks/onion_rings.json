@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:onion_rings",
+  "name": "Цибулеві кільця",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:onion_rings",
+      "text": "Рецепт приготування цибулевих кілець."
+    }
+  ]
+}

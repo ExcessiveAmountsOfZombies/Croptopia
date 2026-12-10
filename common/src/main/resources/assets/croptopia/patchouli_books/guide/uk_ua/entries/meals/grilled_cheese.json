@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:grilled_cheese",
+  "name": "Грильований сир",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grilled_cheese",
+      "text": "Рецепт грильованого сендвічу з сиром."
+    }
+  ]
+}

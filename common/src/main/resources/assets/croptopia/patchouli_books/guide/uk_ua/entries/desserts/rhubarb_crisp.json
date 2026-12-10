@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:rhubarb_crisp",
+  "name": "Чипси з ревеню",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rhubarb_crisp",
+      "text": "Рецепт чипсів з ревеню."
+    }
+  ]
+}

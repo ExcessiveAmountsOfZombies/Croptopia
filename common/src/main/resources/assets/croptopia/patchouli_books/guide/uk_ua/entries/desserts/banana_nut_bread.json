@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:banana_nut_bread",
+  "name": "Банано-горіх. хліб",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:banana_nut_bread",
+      "text": "Рецепт банано-горіхового хліба (У розробці)."
+    }
+  ]
+}

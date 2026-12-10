@@ -1,11 +1,11 @@
 {
-  "name": "구운 순무",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:roasted_turnips",
-  "category": "croptopia:meals",
+  "name": "구운 순무",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_roasted_turnips",
+      "recipe": "croptopia:roasted_turnips",
       "text": "구운 순무 레시피"
     }
   ]

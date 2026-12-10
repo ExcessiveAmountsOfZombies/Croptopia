@@ -1,7 +1,7 @@
 {
-  "name": "Trail Mix",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:trail_mix",
-  "category": "croptopia:snacks",
+  "name": "Trail Mix",
   "pages": [
     {
       "type": "patchouli:crafting",

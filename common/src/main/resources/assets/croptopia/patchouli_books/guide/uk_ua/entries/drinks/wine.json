@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/brewing",
+  "icon": "croptopia:wine",
+  "name": "Вино",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:wine",
+      "text": "Рецепт вина."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "category": "croptopia:snacks/fish_and_seafood",
+  "icon": "croptopia:cooked_shrimp",
+  "name": "Cooked Shrimp",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_shrimp_from_shrimp"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_shrimp_from_smoking_shrimp"
+    }
+  ]
+}

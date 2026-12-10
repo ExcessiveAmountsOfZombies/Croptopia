@@ -1,11 +1,11 @@
 {
-  "name": "키위 소르벳",
+  "category": "croptopia:desserts/frozen_desserts",
   "icon": "croptopia:kiwi_sorbet",
-  "category": "croptopia:desserts",
+  "name": "키위 소르벳",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_kiwi_sorbet",
+      "recipe": "croptopia:kiwi_sorbet",
       "text": "키위 소르벳 레시피"
     }
   ]

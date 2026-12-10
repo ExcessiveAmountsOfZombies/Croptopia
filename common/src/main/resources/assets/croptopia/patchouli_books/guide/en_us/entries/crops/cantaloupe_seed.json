@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:cantaloupe_seed",
+  "name": "Cantaloupe Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cantaloupe_seed"
+    }
+  ]
+}

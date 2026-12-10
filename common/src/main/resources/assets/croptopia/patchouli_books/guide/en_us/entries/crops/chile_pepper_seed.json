@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:chile_pepper_seed",
+  "name": "Chile Pepper Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chile_pepper_seed"
+    }
+  ]
+}

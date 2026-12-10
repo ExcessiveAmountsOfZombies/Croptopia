@@ -1,7 +1,7 @@
 {
-  "name": "Курица с рисом",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_rice",
-  "category": "croptopia:meals",
+  "name": "Курица с рисом",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Thanh protein",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:protein_bar",
-  "category": "croptopia:snacks",
+  "name": "Thanh protein",
   "pages": [
     {
       "type": "patchouli:crafting",

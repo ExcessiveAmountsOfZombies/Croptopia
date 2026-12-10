@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/dairy",
+  "icon": "croptopia:butter",
+  "name": "Масло",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:butter",
+      "text": "Рецепт масла."
+    }
+  ]
+}

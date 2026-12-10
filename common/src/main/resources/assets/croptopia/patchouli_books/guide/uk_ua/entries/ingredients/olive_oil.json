@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:olive_oil",
+  "name": "Оливова олія",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:olive_oil",
+      "text": "Рецепт оливової олії."
+    }
+  ]
+}

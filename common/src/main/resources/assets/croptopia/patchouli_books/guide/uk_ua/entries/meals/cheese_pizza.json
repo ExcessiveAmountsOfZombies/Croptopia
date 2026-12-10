@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:cheese_pizza",
+  "name": "Сирна піца",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheese_pizza",
+      "text": "Рецепт сирної піци."
+    }
+  ]
+}

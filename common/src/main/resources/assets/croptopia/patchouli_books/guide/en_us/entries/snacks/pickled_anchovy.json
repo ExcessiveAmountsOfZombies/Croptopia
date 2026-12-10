@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/fish_and_seafood",
+  "icon": "croptopia:pickled_anchovy",
+  "name": "Pickled Anchovies",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pickled_anchovy"
+    }
+  ]
+}

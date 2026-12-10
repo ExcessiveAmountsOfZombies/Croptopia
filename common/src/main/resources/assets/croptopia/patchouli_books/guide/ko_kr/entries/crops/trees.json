@@ -1,11 +1,15 @@
 {
-  "name": "나무",
+  "category": "croptopia:crops/saplings",
   "icon": "croptopia:apple_sapling",
-  "category": "croptopia:crops",
+  "name": "나무",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "세계 전반에 걸쳐 다양한 열매가 열린 나무가 발견됩니다. 수확하려면, 과일을 우클릭하세요."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_sapling"
     }
   ]
 }

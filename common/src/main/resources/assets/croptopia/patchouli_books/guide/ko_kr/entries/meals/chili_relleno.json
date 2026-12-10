@@ -1,7 +1,7 @@
 {
-  "name": "칠리 레예노",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chili_relleno",
-  "category": "croptopia:meals",
+  "name": "칠리 레예노",
   "pages": [
     {
       "type": "patchouli:crafting",

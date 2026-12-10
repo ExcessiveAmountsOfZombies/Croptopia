@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:buttered_toast",
+  "name": "Масляний тост",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:buttered_toast",
+      "text": "Рецепт приготування масляного тосту."
+    }
+  ]
+}

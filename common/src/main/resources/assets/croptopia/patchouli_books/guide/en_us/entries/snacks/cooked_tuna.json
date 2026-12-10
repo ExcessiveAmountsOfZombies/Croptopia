@@ -1,0 +1,15 @@
+{
+  "category": "croptopia:snacks/fish_and_seafood",
+  "icon": "croptopia:cooked_tuna",
+  "name": "Cooked Tuna",
+  "pages": [
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_tuna_from_smoking_tuna"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_tuna_from_tuna"
+    }
+  ]
+}

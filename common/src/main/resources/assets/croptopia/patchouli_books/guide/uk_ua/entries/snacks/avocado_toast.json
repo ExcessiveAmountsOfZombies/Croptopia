@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:avocado_toast",
+  "name": "Тост з авокадо",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:avocado_toast",
+      "text": "Рецепт приготування тосту з авокадо. (Улюбленець міленіалів у всьому світі!)"
+    }
+  ]
+}

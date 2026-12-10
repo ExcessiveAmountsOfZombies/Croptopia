@@ -1,7 +1,7 @@
 {
-  "name": "Мука",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:flour",
-  "category": "croptopia:ingredients",
+  "name": "Мука",
   "pages": [
     {
       "type": "patchouli:crafting",

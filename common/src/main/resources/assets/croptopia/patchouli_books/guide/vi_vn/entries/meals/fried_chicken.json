@@ -1,7 +1,7 @@
 {
-  "name": "Gà rán",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:fried_chicken",
-  "category": "croptopia:meals",
+  "name": "Gà rán",
   "pages": [
     {
       "type": "patchouli:crafting",

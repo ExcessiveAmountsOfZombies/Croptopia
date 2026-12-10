@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:pecan_pie",
+  "name": "Пекановий пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pecan_pie",
+      "text": "Рецепт пеканового пирога."
+    }
+  ]
+}

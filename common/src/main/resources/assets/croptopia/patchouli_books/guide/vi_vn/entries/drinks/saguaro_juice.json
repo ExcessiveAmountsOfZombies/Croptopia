@@ -1,7 +1,7 @@
 {
-  "name": "Nước ép Saguaro",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:saguaro_juice",
-  "category": "croptopia:drinks",
+  "name": "Nước ép Saguaro",
   "pages": [
     {
       "type": "patchouli:crafting",

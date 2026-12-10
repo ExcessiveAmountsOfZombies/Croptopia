@@ -1,7 +1,7 @@
 {
-  "name": "Ravioli",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:ravioli",
-  "category": "croptopia:ingredients",
+  "name": "Ravioli",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:utensils/tools_and_guide",
+  "icon": "croptopia:food_press",
+  "name": "Харчовий прес",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:food_press",
+      "text": "Рецепт харчового пресу.",
+      "title": "Харчовий прес"
+    }
+  ]
+}

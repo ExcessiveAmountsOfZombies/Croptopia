@@ -1,7 +1,7 @@
 {
-  "name": "Суп из лука-порея",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:leek_soup",
-  "category": "croptopia:snacks",
+  "name": "Суп из лука-порея",
   "pages": [
     {
       "type": "patchouli:crafting",

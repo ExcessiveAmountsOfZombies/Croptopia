@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:meals",
+  "description": "",
+  "icon": "croptopia:ratatouille",
+  "name": "Vegetables & Legumes",
+  "sortnum": 3
+}

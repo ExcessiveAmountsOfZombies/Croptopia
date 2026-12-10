@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:fruit_smoothie",
+  "name": "Фруктове смузі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fruit_smoothie",
+      "text": "Рецепт фруктового смузі."
+    }
+  ]
+}

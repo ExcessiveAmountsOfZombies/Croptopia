@@ -1,7 +1,7 @@
 {
-  "name": "Сэндвич с сыром-гриль",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:grilled_cheese",
-  "category": "croptopia:meals",
+  "name": "Сэндвич с сыром-гриль",
   "pages": [
     {
       "type": "patchouli:crafting",

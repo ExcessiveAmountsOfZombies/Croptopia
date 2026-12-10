@@ -1,11 +1,11 @@
 {
-  "name": "찐 완두콩",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:steamed_green_beans",
-  "category": "croptopia:meals",
+  "name": "찐 완두콩",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_steamed_green_beans",
+      "recipe": "croptopia:steamed_green_beans",
       "text": "찐 완두콩 레시피"
     }
   ]

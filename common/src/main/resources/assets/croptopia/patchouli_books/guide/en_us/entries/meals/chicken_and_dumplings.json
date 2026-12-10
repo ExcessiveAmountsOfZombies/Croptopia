@@ -1,7 +1,7 @@
 {
-  "name": "Chicken and Dumplings",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_dumplings",
-  "category": "croptopia:meals",
+  "name": "Chicken and Dumplings",
   "pages": [
     {
       "type": "patchouli:crafting",

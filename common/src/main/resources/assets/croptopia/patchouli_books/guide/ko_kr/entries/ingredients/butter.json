@@ -1,7 +1,7 @@
 {
-  "name": "버터",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:butter",
-  "category": "croptopia:ingredients",
+  "name": "버터",
   "pages": [
     {
       "type": "patchouli:crafting",

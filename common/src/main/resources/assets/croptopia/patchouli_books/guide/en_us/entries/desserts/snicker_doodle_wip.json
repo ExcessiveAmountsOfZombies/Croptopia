@@ -1,7 +1,7 @@
 {
-  "name": "Snicker Doodle",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:snicker_doodle",
-  "category": "croptopia:desserts",
+  "name": "Snicker Doodle",
   "pages": [
     {
       "type": "patchouli:crafting",

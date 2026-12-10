@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:nutmeg_sapling",
+  "name": "Nutmeg Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:nutmeg_sapling"
+    }
+  ]
+}

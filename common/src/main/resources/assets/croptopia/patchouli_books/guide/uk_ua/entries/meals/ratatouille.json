@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:ratatouille",
+  "name": "Рататуй",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ratatouille",
+      "text": "«Рататуй, що ми сьогодні готуємо?»"
+    }
+  ]
+}

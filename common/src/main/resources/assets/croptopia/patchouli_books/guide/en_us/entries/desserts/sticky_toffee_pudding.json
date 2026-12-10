@@ -1,11 +1,11 @@
 {
-  "name": "Sticky Toffee Pudding",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:sticky_toffee_pudding",
-  "category": "croptopia:desserts",
+  "name": "Sticky Toffee Pudding",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_sticky_toffee_pudding",
+      "recipe": "croptopia:sticky_toffee_pudding",
       "text": "Recipe for a sticky toffee pudding."
     }
   ]

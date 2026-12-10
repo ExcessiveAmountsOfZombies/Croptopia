@@ -1,7 +1,7 @@
 {
-  "name": "Wine",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:wine",
-  "category": "croptopia:drinks",
+  "name": "Wine",
   "pages": [
     {
       "type": "patchouli:crafting",

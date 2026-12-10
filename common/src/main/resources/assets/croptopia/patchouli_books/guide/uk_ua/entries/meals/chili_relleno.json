@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:chili_relleno",
+  "name": "Фарш. перець чилі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chili_relleno",
+      "text": "Рецепт фаршированого перцю чилі.",
+      "title": "Фарш. перець чилі"
+    }
+  ]
+}

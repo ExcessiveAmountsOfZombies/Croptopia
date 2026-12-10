@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:meringue",
+  "name": "Meringue",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:meringue"
+    }
+  ]
+}

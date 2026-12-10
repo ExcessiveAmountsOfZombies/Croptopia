@@ -1,7 +1,7 @@
 {
-  "name": "Карнитас",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:carnitas",
-  "category": "croptopia:meals",
+  "name": "Карнитас",
   "pages": [
     {
       "type": "patchouli:crafting",

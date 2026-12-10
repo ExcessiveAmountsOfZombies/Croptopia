@@ -1,7 +1,7 @@
 {
-  "name": "Olive Oil",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:olive_oil",
-  "category": "croptopia:ingredients",
+  "name": "Olive Oil",
   "pages": [
     {
       "type": "patchouli:crafting",

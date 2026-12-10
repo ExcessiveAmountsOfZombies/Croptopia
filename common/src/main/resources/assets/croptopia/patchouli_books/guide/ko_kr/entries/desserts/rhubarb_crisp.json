@@ -1,11 +1,11 @@
 {
-  "name": "루바브 크리스프",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:rhubarb_crisp",
-  "category": "croptopia:desserts",
+  "name": "루바브 크리스프",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_rhubarb_crisp",
+      "recipe": "croptopia:rhubarb_crisp",
       "text": "루바브 크리스프 레시피"
     }
   ]

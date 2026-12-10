@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:kiwi_sorbet",
+  "name": "Сорбет з ківі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kiwi_sorbet",
+      "text": "Рецепту сорбету з ківі."
+    }
+  ]
+}

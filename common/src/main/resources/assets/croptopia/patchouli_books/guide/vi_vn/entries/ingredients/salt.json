@@ -1,11 +1,19 @@
 {
-  "name": "Muối",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:salt",
-  "category": "croptopia:ingredients",
+  "name": "Muối",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "Muối xuất hiện không nhiều trong quần xã sông và sông Băng. Chúng trông giống như một phiên bản trắng hơn của cát."
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:salt_from_smoking_water_bottle"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:salt_from_water_bottle"
     }
   ]
 }

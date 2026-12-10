@@ -1,11 +1,11 @@
 {
-  "name": "Shepherd's Pie",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:shepherds_pie",
-  "category": "croptopia:meals",
+  "name": "Shepherd's Pie",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_shepherds_pie",
+      "recipe": "croptopia:shepherds_pie",
       "text": "Recipe for a Shepherd's Pie."
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "Пицца суприм",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:supreme_pizza",
-  "category": "croptopia:meals",
+  "name": "Пицца суприм",
   "pages": [
     {
       "type": "patchouli:crafting",

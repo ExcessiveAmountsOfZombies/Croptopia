@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:beef_stew",
+  "name": "Тушкована яловичина",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_stew",
+      "text": "Рецепт тушкованої яловичини."
+    }
+  ]
+}

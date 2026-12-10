@@ -1,7 +1,7 @@
 {
-  "name": "Doughnut",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:doughnut",
-  "category": "croptopia:snacks",
+  "name": "Doughnut",
   "pages": [
     {
       "type": "patchouli:crafting",

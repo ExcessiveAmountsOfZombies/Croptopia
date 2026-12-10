@@ -1,7 +1,7 @@
 {
-  "name": "잼을 바른 토스트",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast_with_jam",
-  "category": "croptopia:snacks",
+  "name": "잼을 바른 토스트",
   "pages": [
     {
       "type": "patchouli:crafting",

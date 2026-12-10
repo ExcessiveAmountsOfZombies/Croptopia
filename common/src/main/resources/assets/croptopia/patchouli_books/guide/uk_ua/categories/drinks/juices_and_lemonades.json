@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:drinks",
+  "description": "",
+  "icon": "croptopia:apple_juice",
+  "name": "Juices & Lemonades",
+  "sortnum": 0
+}

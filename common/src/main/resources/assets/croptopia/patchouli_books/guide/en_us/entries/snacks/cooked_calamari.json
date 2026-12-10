@@ -1,0 +1,23 @@
+{
+  "category": "croptopia:snacks/fish_and_seafood",
+  "icon": "croptopia:cooked_calamari",
+  "name": "Cooked Calamari",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_calamari_from_calamari"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_calamari_from_glowing_calamari"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_calamari_from_smoking_calamari"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_calamari_from_smoking_glowing_calamari"
+    }
+  ]
+}

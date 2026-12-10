@@ -1,6 +1,6 @@
 {
-  "name": "Utensils",
   "description": "All you need to know to craft the different utensils in Croptopia!",
   "icon": "croptopia:frying_pan",
+  "name": "Utensils",
   "sortnum": -90
 }

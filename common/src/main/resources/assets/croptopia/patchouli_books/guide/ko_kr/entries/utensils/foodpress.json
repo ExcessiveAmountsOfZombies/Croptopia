@@ -1,7 +1,7 @@
 {
-  "name": "착즙기",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:food_press",
-  "category": "croptopia:utensils",
+  "name": "착즙기",
   "pages": [
     {
       "type": "patchouli:crafting",

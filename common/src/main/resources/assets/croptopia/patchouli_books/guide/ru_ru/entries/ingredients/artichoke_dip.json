@@ -1,7 +1,7 @@
 {
-  "name": "Артишоковый соус",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:artichoke_dip",
-  "category": "croptopia:ingredients",
+  "name": "Артишоковый соус",
   "pages": [
     {
       "type": "patchouli:crafting",

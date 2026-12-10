@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:buttered_green_beans",
+  "name": "Масляна с. квасоля",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:buttered_green_beans",
+      "text": "Рецепт масляної стручкової квасолі.",
+      "title": "Масляна с. квасоля"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "엔칠라다",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:enchilada",
-  "category": "croptopia:meals",
+  "name": "엔칠라다",
   "pages": [
     {
       "type": "patchouli:crafting",

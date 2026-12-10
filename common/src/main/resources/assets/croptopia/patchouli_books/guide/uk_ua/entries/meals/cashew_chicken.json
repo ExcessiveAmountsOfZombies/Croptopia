@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:cashew_chicken",
+  "name": "Курятина кеш'ю",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cashew_chicken",
+      "text": "Рецепт курятини кеш'ю."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:vanilla_seeds",
+  "name": "Vanilla Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:vanilla_seeds"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "후라이드 치킨",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:fried_chicken",
-  "category": "croptopia:meals",
+  "name": "후라이드 치킨",
   "pages": [
     {
       "type": "patchouli:crafting",

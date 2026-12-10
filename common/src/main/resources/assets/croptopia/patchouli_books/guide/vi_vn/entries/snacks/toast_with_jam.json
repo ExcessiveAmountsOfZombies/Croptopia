@@ -1,7 +1,7 @@
 {
-  "name": "Bánh mì nướng mứt",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast_with_jam",
-  "category": "croptopia:snacks",
+  "name": "Bánh mì nướng mứt",
   "pages": [
     {
       "type": "patchouli:crafting",

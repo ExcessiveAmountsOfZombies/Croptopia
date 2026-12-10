@@ -1,11 +1,11 @@
 {
-  "name": "Корнуоллский пирожок",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cornish_pasty",
-  "category": "croptopia:meals",
+  "name": "Корнуоллский пирожок",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_cornish_pasty",
+      "recipe": "croptopia:cornish_pasty",
       "text": "Рецепт Корнуоллского пирожка."
     }
   ]

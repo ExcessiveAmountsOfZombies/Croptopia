@@ -1,7 +1,7 @@
 {
-  "name": "Grilled Cheese",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:grilled_cheese",
-  "category": "croptopia:meals",
+  "name": "Grilled Cheese",
   "pages": [
     {
       "type": "patchouli:crafting",

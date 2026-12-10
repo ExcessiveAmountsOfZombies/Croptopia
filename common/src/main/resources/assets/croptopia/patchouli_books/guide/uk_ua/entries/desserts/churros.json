@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:churros",
+  "name": "Чурос",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:churros",
+      "text": "Рецепт чурос."
+    }
+  ]
+}

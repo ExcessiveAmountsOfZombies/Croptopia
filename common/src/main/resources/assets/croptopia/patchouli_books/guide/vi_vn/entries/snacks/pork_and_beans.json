@@ -1,7 +1,7 @@
 {
-  "name": "Đậu nấu thịt",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:pork_and_beans",
-  "category": "croptopia:snacks",
+  "name": "Đậu nấu thịt",
   "pages": [
     {
       "type": "patchouli:crafting",

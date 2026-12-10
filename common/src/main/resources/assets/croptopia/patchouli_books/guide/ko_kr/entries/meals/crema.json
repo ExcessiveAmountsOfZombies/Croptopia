@@ -1,7 +1,7 @@
 {
-  "name": "크레마",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:crema",
-  "category": "croptopia:meals",
+  "name": "크레마",
   "pages": [
     {
       "type": "patchouli:crafting",

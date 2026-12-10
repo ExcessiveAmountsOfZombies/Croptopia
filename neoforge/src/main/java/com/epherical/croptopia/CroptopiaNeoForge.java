@@ -206,8 +206,7 @@ public class CroptopiaNeoForge {
                     new CroptopiaItemTagProvider(output, Registries.ITEM, lookupProvider));
             generator.addProvider(true,
                     new DatapackBuiltinEntriesProvider(output, lookupProvider, builder, Set.of(MODID)));
-            generator.addProvider(true,
-                    new CroptopiaRecipeProvider.Runner(output, lookupProvider));
+            generator.addProvider(true, new CroptopiaRecipeProvider.Runner(output, lookupProvider));
             generator.addProvider(true,
                     new CroptopiaBiomeTagProvider(output, lookupProvider));
             generator.addProvider(true,

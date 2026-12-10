@@ -1,7 +1,7 @@
 {
-  "name": "Pizza",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:pizza",
-  "category": "croptopia:meals",
+  "name": "Pizza",
   "pages": [
     {
       "type": "patchouli:crafting",

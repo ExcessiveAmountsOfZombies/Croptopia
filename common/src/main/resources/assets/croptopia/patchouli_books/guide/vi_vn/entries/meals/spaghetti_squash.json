@@ -1,7 +1,7 @@
 {
-  "name": "Bí đỏ mì sợi",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:spaghetti_squash",
-  "category": "croptopia:meals",
+  "name": "Bí đỏ mì sợi",
   "pages": [
     {
       "type": "patchouli:crafting",

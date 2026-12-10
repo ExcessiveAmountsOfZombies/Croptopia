@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/meat_and_eggs",
+  "icon": "croptopia:pickled_eggs",
+  "name": "Pickled Eggs",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pickled_eggs"
+    }
+  ]
+}

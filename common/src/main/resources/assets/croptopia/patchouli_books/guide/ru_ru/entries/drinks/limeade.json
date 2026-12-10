@@ -1,7 +1,7 @@
 {
-  "name": "Лаймнад",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:limeade",
-  "category": "croptopia:drinks",
+  "name": "Лаймнад",
   "pages": [
     {
       "type": "patchouli:crafting",

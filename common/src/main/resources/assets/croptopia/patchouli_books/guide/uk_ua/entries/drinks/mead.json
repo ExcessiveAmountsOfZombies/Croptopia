@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/brewing",
+  "icon": "croptopia:mead",
+  "name": "Медовуха",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mead",
+      "text": "Рецепт медовухи."
+    }
+  ]
+}

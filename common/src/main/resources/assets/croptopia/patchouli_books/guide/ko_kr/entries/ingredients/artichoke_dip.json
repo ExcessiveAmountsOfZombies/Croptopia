@@ -1,7 +1,7 @@
 {
-  "name": "아티초크 디핑소스",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:artichoke_dip",
-  "category": "croptopia:ingredients",
+  "name": "아티초크 디핑소스",
   "pages": [
     {
       "type": "patchouli:crafting",

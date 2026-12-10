@@ -1,7 +1,7 @@
 {
-  "name": "Saguaro Juice",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:saguaro_juice",
-  "category": "croptopia:drinks",
+  "name": "Saguaro Juice",
   "pages": [
     {
       "type": "patchouli:crafting",

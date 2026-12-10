@@ -1,11 +1,15 @@
 {
-  "name": "Cây",
+  "category": "croptopia:crops/saplings",
   "icon": "croptopia:apple_sapling",
-  "category": "croptopia:crops",
+  "name": "Cây",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "Trên thế giới, bạn có thể tìm thấy nhiều loại cây khác nhau với các loại cây trồng tùy chỉnh phát triển trên chúng. Để thu hoạch chúng, bạn có thể nhấp chuột phải vào chúng khi chúng đã chín."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_sapling"
     }
   ]
 }

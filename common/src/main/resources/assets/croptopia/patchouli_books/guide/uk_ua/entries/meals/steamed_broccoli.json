@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:steamed_broccoli",
+  "name": "Пароване броколі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_broccoli",
+      "text": "Рецепт парованого броколі."
+    }
+  ]
+}

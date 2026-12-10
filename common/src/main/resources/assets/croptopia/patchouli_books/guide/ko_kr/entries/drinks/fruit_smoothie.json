@@ -1,7 +1,7 @@
 {
-  "name": "과일 스무디",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:fruit_smoothie",
-  "category": "croptopia:drinks",
+  "name": "과일 스무디",
   "pages": [
     {
       "type": "patchouli:crafting",

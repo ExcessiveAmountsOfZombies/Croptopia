@@ -1,11 +1,11 @@
 {
-  "name": "Sốt rau quả",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:ajvar",
-  "category": "croptopia:ingredients",
+  "name": "Sốt rau quả",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_ajvar",
+      "recipe": "croptopia:ajvar",
       "text": "Công thức làm Sốt rau quả."
     }
   ]

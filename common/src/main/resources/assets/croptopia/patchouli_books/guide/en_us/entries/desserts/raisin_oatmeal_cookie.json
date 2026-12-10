@@ -1,7 +1,7 @@
 {
-  "name": "Raisin Oatmeal Cookie",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:raisin_oatmeal_cookie",
-  "category": "croptopia:desserts",
+  "name": "Raisin Oatmeal Cookie",
   "pages": [
     {
       "type": "patchouli:crafting",

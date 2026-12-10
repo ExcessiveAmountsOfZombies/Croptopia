@@ -1,7 +1,7 @@
 {
-  "name": "Pizza dướng lạp xửa",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:pineapple_pepperoni_pizza",
-  "category": "croptopia:meals",
+  "name": "Pizza dướng lạp xửa",
   "pages": [
     {
       "type": "patchouli:crafting",

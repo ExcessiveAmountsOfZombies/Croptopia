@@ -1,7 +1,7 @@
 {
-  "name": "Beer",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:beer",
-  "category": "croptopia:drinks",
+  "name": "Beer",
   "pages": [
     {
       "type": "patchouli:crafting",

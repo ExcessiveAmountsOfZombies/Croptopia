@@ -1,7 +1,7 @@
 {
-  "name": "Тамал",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:tamales",
-  "category": "croptopia:meals",
+  "name": "Тамал",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:eton_mess",
+  "name": "Ітонський безлад",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eton_mess",
+      "text": "Рецепт ітонського безладу."
+    }
+  ]
+}

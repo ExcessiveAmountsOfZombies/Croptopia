@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:carrot_cake",
+  "name": "Carrot Cake",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:carrot_cake"
+    }
+  ]
+}

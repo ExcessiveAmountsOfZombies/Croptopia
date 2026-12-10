@@ -1,7 +1,7 @@
 {
-  "name": "Fajitas",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:fajitas",
-  "category": "croptopia:meals",
+  "name": "Fajitas",
   "pages": [
     {
       "type": "patchouli:crafting",

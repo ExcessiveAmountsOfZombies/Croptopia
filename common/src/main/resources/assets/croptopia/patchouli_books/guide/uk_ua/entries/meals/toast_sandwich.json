@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:toast_sandwich",
+  "name": "Сендвіч з тостом",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:toast_sandwich",
+      "text": "Рецепт сендвіча з тостом. Ммм... хліб."
+    }
+  ]
+}

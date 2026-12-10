@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:pecan_ice_cream",
+  "name": "Pecan Ice Cream",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pecan_ice_cream"
+    }
+  ]
+}

@@ -1,12 +1,16 @@
 {
-  "name": "Thịt xông khói chín",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:cooked_bacon",
-  "category": "croptopia:snacks",
+  "name": "Thịt xông khói chín",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:cooked_bacon_from_bacon",
       "text": "Công thức"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_bacon_from_smoking_bacon"
     }
   ]
 }

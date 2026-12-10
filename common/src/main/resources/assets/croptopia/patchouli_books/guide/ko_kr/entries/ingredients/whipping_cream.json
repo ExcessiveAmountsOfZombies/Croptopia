@@ -1,7 +1,7 @@
 {
-  "name": "휘핑크림",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:whipping_cream",
-  "category": "croptopia:ingredients",
+  "name": "휘핑크림",
   "pages": [
     {
       "type": "patchouli:crafting",

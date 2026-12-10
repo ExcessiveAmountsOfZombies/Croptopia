@@ -1,11 +1,11 @@
 {
-  "name": "Сэндвич с тостом",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:toast_sandwich",
-  "category": "croptopia:meals",
+  "name": "Сэндвич с тостом",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_toast_sandwich",
+      "recipe": "croptopia:toast_sandwich",
       "text": "Рецепт Сэндвича с тостом."
     }
   ]

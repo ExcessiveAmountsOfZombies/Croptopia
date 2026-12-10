@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:paprika",
+  "name": "Паприка",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:paprika",
+      "text": "Рецепт паприки."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/fruit_and_nuts",
+  "icon": "croptopia:trail_mix",
+  "name": "Трейл-мікс",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:trail_mix",
+      "text": "Рецепт приготування трейл-міксу."
+    }
+  ]
+}

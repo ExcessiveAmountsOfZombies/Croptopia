@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/brewing",
+  "icon": "croptopia:beer",
+  "name": "Пиво",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beer",
+      "text": "Рецепт пива."
+    }
+  ]
+}

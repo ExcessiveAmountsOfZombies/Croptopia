@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:pickled_ginger",
+  "name": "Pickled Ginger",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pickled_ginger"
+    }
+  ]
+}

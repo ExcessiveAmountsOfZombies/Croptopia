@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:carnitas",
+  "name": "Карнітас",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:carnitas",
+      "text": "Рецепт карнітас."
+    }
+  ]
+}

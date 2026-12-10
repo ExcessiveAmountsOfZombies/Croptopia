@@ -1,11 +1,11 @@
 {
-  "name": "Ajvar Toast",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:ajvar_toast",
-  "category": "croptopia:snacks",
+  "name": "Ajvar Toast",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_ajvar_toast",
+      "recipe": "croptopia:ajvar_toast",
       "text": "Recipe for making ajvar toast."
     }
   ]

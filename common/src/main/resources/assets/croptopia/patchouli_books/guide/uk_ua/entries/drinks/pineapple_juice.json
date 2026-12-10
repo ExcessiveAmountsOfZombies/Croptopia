@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:pineapple_juice",
+  "name": "Ананасовий сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pineapple_juice",
+      "text": "Рецепт ананасового соку."
+    }
+  ]
+}

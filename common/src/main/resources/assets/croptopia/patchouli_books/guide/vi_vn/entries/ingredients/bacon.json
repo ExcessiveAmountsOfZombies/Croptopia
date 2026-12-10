@@ -1,11 +1,11 @@
 {
-  "name": "Thịt xông khói",
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
   "icon": "croptopia:bacon",
-  "category": "croptopia:ingredients",
+  "name": "Thịt xông khói",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_bacon",
+      "recipe": "croptopia:bacon",
       "text": "Công thức"
     }
   ]

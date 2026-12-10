@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:roasted_pumpkin_seeds",
+  "name": "Roasted Pumpkin Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_pumpkin_seeds"
+    }
+  ]
+}

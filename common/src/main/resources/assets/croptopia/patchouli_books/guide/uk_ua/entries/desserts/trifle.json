@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:trifle",
+  "name": "Трифл",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:trifle",
+      "text": "Рецепт трифлу."
+    }
+  ]
+}

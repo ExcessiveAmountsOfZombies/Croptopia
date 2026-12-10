@@ -1,7 +1,7 @@
 {
-  "name": "Coffee",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:coffee",
-  "category": "croptopia:drinks",
+  "name": "Coffee",
   "pages": [
     {
       "type": "patchouli:crafting",

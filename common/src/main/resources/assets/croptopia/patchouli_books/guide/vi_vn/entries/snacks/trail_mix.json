@@ -1,7 +1,7 @@
 {
-  "name": "Hỗn hợp hạt và trái cây khô",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:trail_mix",
-  "category": "croptopia:snacks",
+  "name": "Hỗn hợp hạt và trái cây khô",
   "pages": [
     {
       "type": "patchouli:crafting",

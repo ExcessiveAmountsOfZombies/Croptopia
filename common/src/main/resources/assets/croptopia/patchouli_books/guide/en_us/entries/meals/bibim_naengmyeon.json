@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:bibim_naengmyeon",
+  "name": "Bibim Naengmyeon",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:bibim_naengmyeon"
+    }
+  ]
+}

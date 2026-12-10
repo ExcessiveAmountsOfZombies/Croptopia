@@ -1,7 +1,7 @@
 {
-  "name": "Тофубургер",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:tofuburger",
-  "category": "croptopia:meals",
+  "name": "Тофубургер",
   "pages": [
     {
       "type": "patchouli:crafting",

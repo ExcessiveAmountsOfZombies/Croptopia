@@ -1,7 +1,7 @@
 {
-  "name": "BLT 샌드위치",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:blt",
-  "category": "croptopia:meals",
+  "name": "BLT 샌드위치",
   "pages": [
     {
       "type": "patchouli:crafting",

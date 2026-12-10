@@ -1,7 +1,7 @@
 {
-  "name": "Пепперони с ананасом",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:pineapple_pepperoni_pizza",
-  "category": "croptopia:meals",
+  "name": "Пепперони с ананасом",
   "pages": [
     {
       "type": "patchouli:crafting",

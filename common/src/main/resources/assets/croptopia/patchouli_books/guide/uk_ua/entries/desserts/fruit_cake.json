@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:fruit_cake",
+  "name": "Фруктовий пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fruit_cake",
+      "text": "Рецепт фруктового пирога."
+    }
+  ]
+}

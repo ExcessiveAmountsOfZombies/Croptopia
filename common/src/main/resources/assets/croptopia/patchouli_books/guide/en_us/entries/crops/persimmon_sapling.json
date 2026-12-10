@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:persimmon_sapling",
+  "name": "Persimmon Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:persimmon_sapling"
+    }
+  ]
+}

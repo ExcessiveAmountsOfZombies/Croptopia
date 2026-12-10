@@ -1,11 +1,11 @@
 {
-  "name": "Bánh thịt băm phủ khoai tây nướng",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:shepherds_pie",
-  "category": "croptopia:meals",
+  "name": "Bánh thịt băm phủ khoai tây nướng",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_shepherds_pie",
+      "recipe": "croptopia:shepherds_pie",
       "text": "Công thức làm bánh thịt băm phủ khoai tây nướng."
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "Bánh ngô hấp",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:tamales",
-  "category": "croptopia:meals",
+  "name": "Bánh ngô hấp",
   "pages": [
     {
       "type": "patchouli:crafting",

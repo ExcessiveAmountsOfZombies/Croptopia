@@ -1,7 +1,7 @@
 {
-  "name": "Sinh tố cải xoăn",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:kale_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Sinh tố cải xoăn",
   "pages": [
     {
       "type": "patchouli:crafting",

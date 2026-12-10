@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/dyes_and_other_supplies",
+  "icon": "croptopia:corn_husk",
+  "name": "Кукурудз. лушпиння",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:corn_husk",
+      "text": "Рецепт кукурудзяного лушпиння."
+    }
+  ]
+}

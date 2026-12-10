@@ -1,7 +1,7 @@
 {
-  "name": "Hành tây chiên giòn",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:onion_rings",
-  "category": "croptopia:snacks",
+  "name": "Hành tây chiên giòn",
   "pages": [
     {
       "type": "patchouli:crafting",

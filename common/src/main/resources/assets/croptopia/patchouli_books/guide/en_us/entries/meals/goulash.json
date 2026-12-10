@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:goulash",
+  "name": "Goulash",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:goulash"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:salsa",
+  "name": "Сальса",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:salsa",
+      "text": "Рецепт сальси."
+    }
+  ]
+}

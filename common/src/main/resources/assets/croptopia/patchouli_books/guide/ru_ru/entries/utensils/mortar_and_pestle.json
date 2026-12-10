@@ -1,7 +1,7 @@
 {
-  "name": "Ступка и пестик",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:mortar_and_pestle",
-  "category": "croptopia:utensils",
+  "name": "Ступка и пестик",
   "pages": [
     {
       "type": "patchouli:crafting",

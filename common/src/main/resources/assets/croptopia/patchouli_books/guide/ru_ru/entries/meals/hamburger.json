@@ -1,7 +1,7 @@
 {
-  "name": "Гамбургер",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:hamburger",
-  "category": "croptopia:meals",
+  "name": "Гамбургер",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,15 @@
+{
+  "category": "croptopia:snacks/meat_and_eggs",
+  "icon": "croptopia:cooked_ravager_meat",
+  "name": "Cooked Ravager Meat",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_ravager_meat_from_raw_ravager_meat"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_ravager_meat_from_smoking_raw_ravager_meat"
+    }
+  ]
+}

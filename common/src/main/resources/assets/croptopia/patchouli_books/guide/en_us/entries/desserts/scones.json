@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:scones",
+  "name": "Scones",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:scones"
+    }
+  ]
+}

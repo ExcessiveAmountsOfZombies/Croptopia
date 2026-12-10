@@ -1,7 +1,7 @@
 {
-  "name": "Refried Beans",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:refried_beans",
-  "category": "croptopia:meals",
+  "name": "Refried Beans",
   "pages": [
     {
       "type": "patchouli:crafting",

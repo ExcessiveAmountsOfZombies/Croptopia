@@ -1,7 +1,7 @@
 {
-  "name": "Kẹo bơ hạnh nhân",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:almond_brittle",
-  "category": "croptopia:desserts",
+  "name": "Kẹo bơ hạnh nhân",
   "pages": [
     {
       "type": "patchouli:crafting",

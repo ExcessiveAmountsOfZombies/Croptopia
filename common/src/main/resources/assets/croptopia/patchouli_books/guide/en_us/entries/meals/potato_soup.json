@@ -1,11 +1,11 @@
 {
-  "name": "Potato Soup",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:potato_soup",
-  "category": "croptopia:meals",
+  "name": "Potato Soup",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_potato_soup",
+      "recipe": "croptopia:potato_soup",
       "text": "Recipe"
     }
   ]

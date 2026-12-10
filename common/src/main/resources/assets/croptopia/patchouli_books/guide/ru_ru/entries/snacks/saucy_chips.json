@@ -1,7 +1,7 @@
 {
-  "name": "Чипсы с соусом",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:saucy_chips",
-  "category": "croptopia:snacks",
+  "name": "Чипсы с соусом",
   "pages": [
     {
       "type": "patchouli:crafting",

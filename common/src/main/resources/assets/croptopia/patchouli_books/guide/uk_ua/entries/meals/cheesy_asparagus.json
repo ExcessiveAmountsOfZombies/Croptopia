@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:cheesy_asparagus",
+  "name": "Сирна спаржа",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheesy_asparagus",
+      "text": "Рецепт сирної спаржі."
+    }
+  ]
+}

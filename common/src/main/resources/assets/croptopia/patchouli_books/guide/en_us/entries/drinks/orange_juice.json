@@ -1,7 +1,7 @@
 {
-  "name": "Orange Juice",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:orange_juice",
-  "category": "croptopia:drinks",
+  "name": "Orange Juice",
   "pages": [
     {
       "type": "patchouli:crafting",

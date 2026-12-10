@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:bellpepper_seed",
+  "name": "Bell Pepper Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:bellpepper_seed"
+    }
+  ]
+}

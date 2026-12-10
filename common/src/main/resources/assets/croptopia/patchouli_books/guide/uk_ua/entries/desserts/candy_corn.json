@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:candy_corn",
+  "name": "Кукурудзяні цукерки",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:candy_corn",
+      "text": "Рецепт кукурудзяних цукерок."
+    }
+  ]
+}

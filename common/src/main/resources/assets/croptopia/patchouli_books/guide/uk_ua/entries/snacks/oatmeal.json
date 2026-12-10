@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:oatmeal",
+  "name": "Вівсяна каша",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:oatmeal",
+      "text": "Рецепт приготування вівсяної каші."
+    }
+  ]
+}

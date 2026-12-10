@@ -1,7 +1,7 @@
 {
-  "name": "Sô cô la",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:chocolate",
-  "category": "croptopia:ingredients",
+  "name": "Sô cô la",
   "pages": [
     {
       "type": "patchouli:crafting",

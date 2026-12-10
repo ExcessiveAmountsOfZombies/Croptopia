@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:mango_ice_cream",
+  "name": "Mango Ice Cream",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mango_ice_cream"
+    }
+  ]
+}

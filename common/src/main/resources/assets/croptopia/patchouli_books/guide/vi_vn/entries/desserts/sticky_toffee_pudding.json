@@ -1,11 +1,11 @@
 {
-  "name": "Bánh pudding kẹo bơ cứng",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:sticky_toffee_pudding",
-  "category": "croptopia:desserts",
+  "name": "Bánh pudding kẹo bơ cứng",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_sticky_toffee_pudding",
+      "recipe": "croptopia:sticky_toffee_pudding",
       "text": "Công thức làm bánh pudding kẹo bơ cứng."
     }
   ]

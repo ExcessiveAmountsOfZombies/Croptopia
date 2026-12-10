@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:bibimbap",
+  "name": "Bibimbap",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:bibimbap"
+    }
+  ]
+}

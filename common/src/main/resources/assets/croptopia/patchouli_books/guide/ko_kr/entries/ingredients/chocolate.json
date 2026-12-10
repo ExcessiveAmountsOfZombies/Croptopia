@@ -1,7 +1,7 @@
 {
-  "name": "초콜릿",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:chocolate",
-  "category": "croptopia:ingredients",
+  "name": "초콜릿",
   "pages": [
     {
       "type": "patchouli:crafting",

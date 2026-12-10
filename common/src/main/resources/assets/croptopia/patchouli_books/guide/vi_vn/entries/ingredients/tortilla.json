@@ -1,7 +1,7 @@
 {
-  "name": "Bánh Tortilla",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:tortilla",
-  "category": "croptopia:ingredients",
+  "name": "Bánh Tortilla",
   "pages": [
     {
       "type": "patchouli:crafting",

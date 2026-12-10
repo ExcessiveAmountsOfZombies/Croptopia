@@ -1,11 +1,11 @@
 {
-  "name": "Roasted Turnips",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:roasted_turnips",
-  "category": "croptopia:meals",
+  "name": "Roasted Turnips",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_roasted_turnips",
+      "recipe": "croptopia:roasted_turnips",
       "text": "Recipe"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "Pork and Beans",
+  "category": "croptopia:snacks/meat_and_eggs",
   "icon": "croptopia:pork_and_beans",
-  "category": "croptopia:snacks",
+  "name": "Pork and Beans",
   "pages": [
     {
       "type": "patchouli:crafting",

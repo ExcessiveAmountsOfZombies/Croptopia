@@ -1,7 +1,7 @@
 {
-  "name": "Nutty Cookie",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:nutty_cookie",
-  "category": "croptopia:desserts",
+  "name": "Nutty Cookie",
   "pages": [
     {
       "type": "patchouli:crafting",

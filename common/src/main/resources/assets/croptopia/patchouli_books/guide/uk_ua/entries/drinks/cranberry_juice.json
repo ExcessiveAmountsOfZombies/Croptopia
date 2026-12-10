@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:cranberry_juice",
+  "name": "Журавлиний сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cranberry_juice",
+      "text": "Рецепт журавлиного соку."
+    }
+  ]
+}

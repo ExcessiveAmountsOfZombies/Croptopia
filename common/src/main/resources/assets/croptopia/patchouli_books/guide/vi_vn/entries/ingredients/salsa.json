@@ -1,7 +1,7 @@
 {
-  "name": "Sốt Salsa",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:salsa",
-  "category": "croptopia:ingredients",
+  "name": "Sốt Salsa",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,11 +1,11 @@
 {
-  "name": "비프 웰링턴",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_wellington",
-  "category": "croptopia:meals",
+  "name": "비프 웰링턴",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_wellington",
+      "recipe": "croptopia:beef_wellington",
       "text": "비프 웰링턴 레시피"
     }
   ]

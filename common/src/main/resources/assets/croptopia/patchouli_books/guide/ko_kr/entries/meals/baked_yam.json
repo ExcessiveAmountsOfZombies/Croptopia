@@ -1,12 +1,16 @@
 {
-  "name": "구운 마",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:baked_yam",
-  "category": "croptopia:meals",
+  "name": "구운 마",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_yam_from_yam",
       "text": "구운 마 레시피"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_yam_from_smoking_yam"
     }
   ]
 }

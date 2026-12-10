@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:utensils/tools_and_guide",
+  "icon": "croptopia:frying_pan",
+  "name": "Сковорода",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:frying_pan",
+      "text": "Рецепт сковороди."
+    }
+  ]
+}

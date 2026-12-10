@@ -1,12 +1,20 @@
 {
-  "name": "Запечённая фасоль",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:baked_beans",
-  "category": "croptopia:snacks",
+  "name": "Запечённая фасоль",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_beans_from_blackbean",
       "text": "Рецепт Запечённой фасоли."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:baked_beans"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_beans_from_smoking_blackbean"
     }
   ]
 }

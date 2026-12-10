@@ -1,7 +1,7 @@
 {
-  "name": "Ириски «Кэнди корн»",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:candy_corn",
-  "category": "croptopia:desserts",
+  "name": "Ириски «Кэнди корн»",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:snacks",
+  "description": "",
+  "icon": "croptopia:potato_chips",
+  "name": "Vegetables & Legumes",
+  "sortnum": 2
+}

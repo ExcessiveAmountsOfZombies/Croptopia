@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:cabbage_roll",
+  "name": "Cabbage Roll",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cabbage_roll"
+    }
+  ]
+}

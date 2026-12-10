@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:dragon_egg_omelette",
+  "name": "Dragon Egg Omelette",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:dragon_egg_omelette"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Bánh burrito chiên",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chimichanga",
-  "category": "croptopia:meals",
+  "name": "Bánh burrito chiên",
   "pages": [
     {
       "type": "patchouli:crafting",

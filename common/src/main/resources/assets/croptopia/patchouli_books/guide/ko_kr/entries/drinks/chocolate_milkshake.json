@@ -1,7 +1,7 @@
 {
-  "name": "초콜릿 밀크쉐이크",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:chocolate_milkshake",
-  "category": "croptopia:drinks",
+  "name": "초콜릿 밀크쉐이크",
   "pages": [
     {
       "type": "patchouli:crafting",

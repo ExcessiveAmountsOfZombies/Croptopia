@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:snacks/meat_and_eggs",
+  "icon": "croptopia:pork_and_beans",
+  "name": "Свинина й квасоля",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pork_and_beans",
+      "text": "Рецепт приготування свинини й квасолі."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:utensils/tools_and_guide",
+  "icon": "croptopia:mortar_and_pestle",
+  "name": "Ступка з товкачиком",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mortar_and_pestle",
+      "text": "Рецепт ступки з товкачикаом."
+    }
+  ]
+}

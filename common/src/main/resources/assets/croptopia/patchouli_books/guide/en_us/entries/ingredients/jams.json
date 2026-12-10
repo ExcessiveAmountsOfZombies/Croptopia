@@ -1,7 +1,7 @@
 {
-  "name": "Jam",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:grape_jam",
-  "category": "croptopia:ingredients",
+  "name": "Jam",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Stuffed Poblanos",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:stuffed_poblanos",
-  "category": "croptopia:meals",
+  "name": "Stuffed Poblanos",
   "pages": [
     {
       "type": "patchouli:crafting",

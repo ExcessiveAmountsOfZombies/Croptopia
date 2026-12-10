@@ -1,11 +1,11 @@
 {
-  "name": "코타지 파이",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:shepherds_pie",
-  "category": "croptopia:meals",
+  "name": "코타지 파이",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_shepherds_pie",
+      "recipe": "croptopia:shepherds_pie",
       "text": "코타지 파이 레시피"
     }
   ]

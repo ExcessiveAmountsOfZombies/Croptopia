@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:beetroot_salad",
+  "name": "Beetroot Salad",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beetroot_salad"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "샐러드류",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:cucumber_salad",
-  "category": "croptopia:snacks",
+  "name": "샐러드류",
   "pages": [
     {
       "type": "patchouli:crafting",

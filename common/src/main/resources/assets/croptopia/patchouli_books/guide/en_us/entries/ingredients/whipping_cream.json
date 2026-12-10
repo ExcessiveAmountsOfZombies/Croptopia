@@ -1,7 +1,7 @@
 {
-  "name": "Whipping Cream",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:whipping_cream",
-  "category": "croptopia:ingredients",
+  "name": "Whipping Cream",
   "pages": [
     {
       "type": "patchouli:crafting",

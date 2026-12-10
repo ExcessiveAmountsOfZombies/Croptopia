@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/grains_and_dairy",
+  "icon": "croptopia:corn_bread",
+  "name": "Corn Bread",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:corn_bread"
+    }
+  ]
+}

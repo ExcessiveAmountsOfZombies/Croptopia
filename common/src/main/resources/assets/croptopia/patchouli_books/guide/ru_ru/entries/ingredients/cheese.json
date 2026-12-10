@@ -1,7 +1,7 @@
 {
-  "name": "Сыр",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:cheese",
-  "category": "croptopia:ingredients",
+  "name": "Сыр",
   "pages": [
     {
       "type": "patchouli:crafting",

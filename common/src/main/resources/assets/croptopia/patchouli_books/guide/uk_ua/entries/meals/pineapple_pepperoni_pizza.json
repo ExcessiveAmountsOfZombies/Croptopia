@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:pineapple_pepperoni_pizza",
+  "name": "Ананасова піца",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pineapple_pepperoni_pizza",
+      "text": "Рецепт ананасової піци з пепероні. Ананасам місце на піці.",
+      "title": "Ананасова піца"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "name": "Măng tây đút lò",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:roasted_asparagus",
-  "category": "croptopia:meals",
+  "name": "Măng tây đút lò",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_roasted_asparagus",
+      "recipe": "croptopia:roasted_asparagus",
       "text": "Công thức"
     }
   ]

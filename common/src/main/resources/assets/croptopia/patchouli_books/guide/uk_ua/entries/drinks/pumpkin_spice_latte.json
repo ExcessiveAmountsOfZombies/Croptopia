@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:drinks/tea_and_coffee",
+  "icon": "croptopia:pumpkin_spice_latte",
+  "name": "Гарб. лате зі спец.",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pumpkin_spice_latte",
+      "text": "Рецепт гарбузового лате зі спеціями.",
+      "title": "Гарб. лате зі спеціями"
+    }
+  ]
+}

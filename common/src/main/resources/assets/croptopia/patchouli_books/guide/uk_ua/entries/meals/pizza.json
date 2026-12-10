@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:pizza",
+  "name": "Піца",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pizza",
+      "text": "Рецепт піци."
+    }
+  ]
+}

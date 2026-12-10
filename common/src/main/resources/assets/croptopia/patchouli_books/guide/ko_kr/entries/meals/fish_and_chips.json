@@ -1,11 +1,11 @@
 {
-  "name": "피쉬 앤 칩스",
+  "category": "croptopia:meals/fish_and_seafood",
   "icon": "croptopia:fish_and_chips",
-  "category": "croptopia:meals",
+  "name": "피쉬 앤 칩스",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_fish_and_chips",
+      "recipe": "croptopia:fish_and_chips",
       "text": "피쉬 앤 칩스 레시피"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "name": "올리브 오일",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:olive_oil",
-  "category": "croptopia:ingredients",
+  "name": "올리브 오일",
   "pages": [
     {
       "type": "patchouli:crafting",

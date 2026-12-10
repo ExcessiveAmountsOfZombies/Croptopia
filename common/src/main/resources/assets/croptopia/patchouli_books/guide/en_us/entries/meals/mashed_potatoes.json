@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:mashed_potatoes",
+  "name": "Mashed Potatoes",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mashed_potatoes"
+    }
+  ]
+}

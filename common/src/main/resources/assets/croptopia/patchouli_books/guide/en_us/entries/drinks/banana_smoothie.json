@@ -1,7 +1,7 @@
 {
-  "name": "Banana Smoothie",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:banana_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Banana Smoothie",
   "pages": [
     {
       "type": "patchouli:crafting",

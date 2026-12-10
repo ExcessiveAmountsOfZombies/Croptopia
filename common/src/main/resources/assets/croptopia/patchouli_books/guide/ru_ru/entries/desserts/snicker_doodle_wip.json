@@ -1,7 +1,7 @@
 {
-  "name": "Печенье «Сникердудл»",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:snicker_doodle",
-  "category": "croptopia:desserts",
+  "name": "Печенье «Сникердудл»",
   "pages": [
     {
       "type": "patchouli:crafting",

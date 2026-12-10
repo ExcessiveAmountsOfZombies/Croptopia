@@ -1,7 +1,7 @@
 {
-  "name": "튀긴 콩",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:refried_beans",
-  "category": "croptopia:meals",
+  "name": "튀긴 콩",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:spaghetti_squash",
+  "name": "Кабакове спагеті",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:spaghetti_squash",
+      "text": "Рецепт кабакового спагеті."
+    }
+  ]
+}

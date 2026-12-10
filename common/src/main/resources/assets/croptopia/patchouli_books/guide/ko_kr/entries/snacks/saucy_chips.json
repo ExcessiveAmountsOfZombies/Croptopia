@@ -1,7 +1,7 @@
 {
-  "name": "양념된 감자칩",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:saucy_chips",
-  "category": "croptopia:snacks",
+  "name": "양념된 감자칩",
   "pages": [
     {
       "type": "patchouli:crafting",

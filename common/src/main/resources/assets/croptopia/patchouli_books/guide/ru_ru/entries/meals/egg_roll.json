@@ -1,7 +1,7 @@
 {
-  "name": "Яичный рулет",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:egg_roll",
-  "category": "croptopia:meals",
+  "name": "Яичный рулет",
   "pages": [
     {
       "type": "patchouli:crafting",

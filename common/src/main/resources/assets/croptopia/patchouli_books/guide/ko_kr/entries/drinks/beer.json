@@ -1,7 +1,7 @@
 {
-  "name": "맥주",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:beer",
-  "category": "croptopia:drinks",
+  "name": "맥주",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,11 +1,11 @@
 {
-  "name": "Eton Mess",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:eton_mess",
-  "category": "croptopia:desserts",
+  "name": "Eton Mess",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_eton_mess",
+      "recipe": "croptopia:eton_mess",
       "text": "Recipe for eton mess."
     }
   ]

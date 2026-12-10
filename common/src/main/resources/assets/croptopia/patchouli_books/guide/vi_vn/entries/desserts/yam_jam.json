@@ -1,7 +1,7 @@
 {
-  "name": "Mứt khoai",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:yam_jam",
-  "category": "croptopia:desserts",
+  "name": "Mứt khoai",
   "pages": [
     {
       "type": "patchouli:crafting",

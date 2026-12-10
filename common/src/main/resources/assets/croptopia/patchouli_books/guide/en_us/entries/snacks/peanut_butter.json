@@ -1,11 +1,11 @@
 {
-  "name": "Peanut Butter",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:peanut_butter",
-  "category": "croptopia:snacks",
+  "name": "Peanut Butter",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_peanut_butter",
+      "recipe": "croptopia:peanut_butter",
       "text": "Recipe"
     }
   ]

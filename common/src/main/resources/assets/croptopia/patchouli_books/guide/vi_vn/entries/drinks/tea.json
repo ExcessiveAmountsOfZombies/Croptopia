@@ -1,11 +1,11 @@
 {
-  "name": "Trà",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:tea",
-  "category": "croptopia:drinks",
+  "name": "Trà",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_tea",
+      "recipe": "croptopia:tea",
       "text": "Công thức pha trà."
     }
   ]

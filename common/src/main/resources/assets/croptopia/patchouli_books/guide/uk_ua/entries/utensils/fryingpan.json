@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:utensils/tools_and_guide",
+  "icon": "croptopia:cooking_pot",
+  "name": "Каструля",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cooking_pot",
+      "text": "Рецепт каструлі."
+    }
+  ]
+}

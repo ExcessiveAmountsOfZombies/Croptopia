@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/brewing",
+  "icon": "croptopia:rum",
+  "name": "Ром",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rum",
+      "text": "Рецепт рому."
+    }
+  ]
+}

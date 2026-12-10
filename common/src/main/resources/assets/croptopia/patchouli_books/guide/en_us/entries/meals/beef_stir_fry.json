@@ -1,11 +1,11 @@
 {
-  "name": "Beef Stir Fry",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_stir_fry",
-  "category": "croptopia:meals",
+  "name": "Beef Stir Fry",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_stir_fry",
+      "recipe": "croptopia:beef_stir_fry",
       "text": "Recipe"
     }
   ]

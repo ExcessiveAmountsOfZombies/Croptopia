@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:melon_juice",
+  "name": "Кавуновий сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:melon_juice",
+      "text": "Рецепт кавунового соку."
+    }
+  ]
+}

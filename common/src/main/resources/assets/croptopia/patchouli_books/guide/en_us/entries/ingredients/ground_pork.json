@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
+  "icon": "croptopia:ground_pork",
+  "name": "Ground Pork",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ground_pork"
+    }
+  ]
+}

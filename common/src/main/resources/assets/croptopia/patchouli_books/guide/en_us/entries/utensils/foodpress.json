@@ -1,7 +1,7 @@
 {
-  "name": "Food Press",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:food_press",
-  "category": "croptopia:utensils",
+  "name": "Food Press",
   "pages": [
     {
       "type": "patchouli:crafting",

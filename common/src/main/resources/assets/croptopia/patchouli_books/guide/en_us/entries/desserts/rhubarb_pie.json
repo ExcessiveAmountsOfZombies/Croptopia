@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:rhubarb_pie",
+  "name": "Rhubarb Pie",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rhubarb_pie"
+    }
+  ]
+}

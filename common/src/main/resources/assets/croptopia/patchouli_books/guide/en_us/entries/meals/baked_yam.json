@@ -1,12 +1,16 @@
 {
-  "name": "Baked Yam",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:baked_yam",
-  "category": "croptopia:meals",
+  "name": "Baked Yam",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:baked_yam_from_yam",
       "text": "Recipe"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:baked_yam_from_smoking_yam"
     }
   ]
 }

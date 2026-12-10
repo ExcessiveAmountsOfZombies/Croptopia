@@ -1,7 +1,7 @@
 {
-  "name": "Овсяная каша",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:oatmeal",
-  "category": "croptopia:snacks",
+  "name": "Овсяная каша",
   "pages": [
     {
       "type": "patchouli:crafting",

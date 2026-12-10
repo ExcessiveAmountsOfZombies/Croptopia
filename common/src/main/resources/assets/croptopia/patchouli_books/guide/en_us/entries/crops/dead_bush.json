@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/wood_and_wild_plants",
+  "icon": "minecraft:dead_bush",
+  "name": "Dead Bush",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:dead_bush"
+    }
+  ]
+}

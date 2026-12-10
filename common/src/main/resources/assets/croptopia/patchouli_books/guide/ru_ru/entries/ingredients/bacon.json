@@ -1,11 +1,11 @@
 {
-  "name": "Бекон",
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
   "icon": "croptopia:bacon",
-  "category": "croptopia:ingredients",
+  "name": "Бекон",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_bacon",
+      "recipe": "croptopia:bacon",
       "text": "Рецепт Бекона."
     }
   ]

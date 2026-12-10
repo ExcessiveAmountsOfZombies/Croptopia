@@ -1,7 +1,7 @@
 {
-  "name": "튀김류",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:french_fries",
-  "category": "croptopia:snacks",
+  "name": "튀김류",
   "pages": [
     {
       "type": "patchouli:crafting",

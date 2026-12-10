@@ -1,7 +1,7 @@
 {
-  "name": "Kem tươi",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:whipping_cream",
-  "category": "croptopia:ingredients",
+  "name": "Kem tươi",
   "pages": [
     {
       "type": "patchouli:crafting",

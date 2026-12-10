@@ -1,11 +1,11 @@
 {
-  "name": "채소볶음",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:stir_fry",
-  "category": "croptopia:meals",
+  "name": "채소볶음",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_stir_fry",
+      "recipe": "croptopia:stir_fry",
       "text": "채소볶음 레시피"
     }
   ]

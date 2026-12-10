@@ -1,7 +1,7 @@
 {
-  "name": "Phô mai",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:cheese",
-  "category": "croptopia:ingredients",
+  "name": "Phô mai",
   "pages": [
     {
       "type": "patchouli:crafting",

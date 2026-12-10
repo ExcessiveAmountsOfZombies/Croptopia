@@ -1,7 +1,7 @@
 {
-  "name": "Клюквенный сок",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:cranberry_juice",
-  "category": "croptopia:drinks",
+  "name": "Клюквенный сок",
   "pages": [
     {
       "type": "patchouli:crafting",

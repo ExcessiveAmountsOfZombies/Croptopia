@@ -1,7 +1,7 @@
 {
-  "name": "Pepperoni",
+  "category": "croptopia:ingredients/meat_and_plant_proteins",
   "icon": "croptopia:pepperoni",
-  "category": "croptopia:ingredients",
+  "name": "Pepperoni",
   "pages": [
     {
       "type": "patchouli:crafting",

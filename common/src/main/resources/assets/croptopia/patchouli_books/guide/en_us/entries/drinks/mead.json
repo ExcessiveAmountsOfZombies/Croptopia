@@ -1,7 +1,7 @@
 {
-  "name": "Mead",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:mead",
-  "category": "croptopia:drinks",
+  "name": "Mead",
   "pages": [
     {
       "type": "patchouli:crafting",

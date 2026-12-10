@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/saplings",
+  "icon": "croptopia:starfruit_sapling",
+  "name": "Star Fruit Sapling",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:starfruit_sapling"
+    }
+  ]
+}

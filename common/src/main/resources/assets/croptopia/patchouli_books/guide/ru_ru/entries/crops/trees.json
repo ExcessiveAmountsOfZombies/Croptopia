@@ -1,11 +1,15 @@
 {
-  "name": "Деревья",
+  "category": "croptopia:crops/saplings",
   "icon": "croptopia:apple_sapling",
-  "category": "croptopia:crops",
+  "name": "Деревья",
   "pages": [
     {
       "type": "patchouli:text",
       "text": "Помимо огородных растений, мод добавляет ещё и деревья. Собирать урожай можно нажава ПКМ по полностью выросшему дереву."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_sapling"
     }
   ]
 }

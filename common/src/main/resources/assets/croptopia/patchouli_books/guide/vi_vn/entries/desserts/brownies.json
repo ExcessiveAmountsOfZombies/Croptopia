@@ -1,7 +1,7 @@
 {
-  "name": "Bánh brownie sô cô la",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:brownies",
-  "category": "croptopia:desserts",
+  "name": "Bánh brownie sô cô la",
   "pages": [
     {
       "type": "patchouli:crafting",

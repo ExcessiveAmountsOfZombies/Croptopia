@@ -1,7 +1,7 @@
 {
-  "name": "Чимичанга",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chimichanga",
-  "category": "croptopia:meals",
+  "name": "Чимичанга",
   "pages": [
     {
       "type": "patchouli:crafting",

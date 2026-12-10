@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:strawberry_smoothie",
+  "name": "Полуничне смузі",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:strawberry_smoothie",
+      "text": "Рецепт полуничного смузі."
+    }
+  ]
+}

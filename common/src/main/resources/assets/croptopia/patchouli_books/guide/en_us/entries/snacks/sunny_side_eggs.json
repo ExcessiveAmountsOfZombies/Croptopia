@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/meat_and_eggs",
+  "icon": "croptopia:sunny_side_eggs",
+  "name": "Sunny Side Up Eggs",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sunny_side_eggs"
+    }
+  ]
+}

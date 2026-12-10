@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:orange_chicken",
+  "name": "Orange Chicken",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:orange_chicken"
+    }
+  ]
+}

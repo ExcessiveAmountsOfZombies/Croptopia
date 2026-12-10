@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:drinks",
+  "description": "",
+  "icon": "croptopia:banana_smoothie",
+  "name": "Smoothies & Milk Drinks",
+  "sortnum": 1
+}

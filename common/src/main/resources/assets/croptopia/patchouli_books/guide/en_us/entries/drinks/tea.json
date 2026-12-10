@@ -1,11 +1,11 @@
 {
-  "name": "Tea",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:tea",
-  "category": "croptopia:drinks",
+  "name": "Tea",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_tea",
+      "recipe": "croptopia:tea",
       "text": "Recipe for tea."
     }
   ]

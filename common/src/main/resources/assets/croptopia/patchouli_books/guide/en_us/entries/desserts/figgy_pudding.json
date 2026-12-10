@@ -1,11 +1,11 @@
 {
-  "name": "Figgy Pudding",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:figgy_pudding",
-  "category": "croptopia:desserts",
+  "name": "Figgy Pudding",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_figgy_pudding",
+      "recipe": "croptopia:figgy_pudding",
       "text": "Recipe for figgy pudding."
     }
   ]

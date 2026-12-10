@@ -1,7 +1,7 @@
 {
-  "name": "Cối và chày",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:mortar_and_pestle",
-  "category": "croptopia:utensils",
+  "name": "Cối và chày",
   "pages": [
     {
       "type": "patchouli:crafting",

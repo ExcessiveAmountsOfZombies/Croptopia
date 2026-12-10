@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/juices_and_lemonades",
+  "icon": "croptopia:grape_juice",
+  "name": "Виноградний сік",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grape_juice",
+      "text": "Рецепт виноградного соку."
+    }
+  ]
+}

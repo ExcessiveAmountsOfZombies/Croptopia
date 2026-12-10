@@ -1,11 +1,11 @@
 {
-  "name": "땅콩버터",
+  "category": "croptopia:snacks/fruit_and_nuts",
   "icon": "croptopia:peanut_butter",
-  "category": "croptopia:snacks",
+  "name": "땅콩버터",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_peanut_butter",
+      "recipe": "croptopia:peanut_butter",
       "text": "땅콩버터 레시피"
     }
   ]

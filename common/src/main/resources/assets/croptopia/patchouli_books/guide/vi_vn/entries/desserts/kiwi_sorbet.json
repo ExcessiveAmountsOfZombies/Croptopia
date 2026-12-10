@@ -1,11 +1,11 @@
 {
-  "name": "Kem vị Kiwi",
+  "category": "croptopia:desserts/frozen_desserts",
   "icon": "croptopia:kiwi_sorbet",
-  "category": "croptopia:desserts",
+  "name": "Kem vị Kiwi",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_kiwi_sorbet",
+      "recipe": "croptopia:kiwi_sorbet",
       "text": "Công thức"
     }
   ]

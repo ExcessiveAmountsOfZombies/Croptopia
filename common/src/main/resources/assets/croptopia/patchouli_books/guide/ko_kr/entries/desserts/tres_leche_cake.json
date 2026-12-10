@@ -1,7 +1,7 @@
 {
-  "name": "트레스 레체스 케이크",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:tres_leche_cake",
-  "category": "croptopia:desserts",
+  "name": "트레스 레체스 케이크",
   "pages": [
     {
       "type": "patchouli:crafting",

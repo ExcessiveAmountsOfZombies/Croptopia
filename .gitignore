@@ -110,6 +110,7 @@ gradle-app.setting
 .gradletasknamecache
 
 **/build/
+/neoforge/src/extraDatagen/
 
 # Common working directory
 run/

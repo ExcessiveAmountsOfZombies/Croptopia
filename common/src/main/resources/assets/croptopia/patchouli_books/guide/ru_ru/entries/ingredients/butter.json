@@ -1,7 +1,7 @@
 {
-  "name": "Масло",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:butter",
-  "category": "croptopia:ingredients",
+  "name": "Масло",
   "pages": [
     {
       "type": "patchouli:crafting",

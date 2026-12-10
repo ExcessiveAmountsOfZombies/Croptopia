@@ -1,7 +1,7 @@
 {
-  "name": "Bơ đậu phộng và mứt",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:peanut_butter_and_jam",
-  "category": "croptopia:meals",
+  "name": "Bơ đậu phộng và mứt",
   "pages": [
     {
       "type": "patchouli:crafting",

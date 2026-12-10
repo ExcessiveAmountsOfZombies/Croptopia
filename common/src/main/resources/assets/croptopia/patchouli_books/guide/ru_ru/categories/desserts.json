@@ -1,5 +1,5 @@
 {
-  "name": "Десерты",
   "description": "Всякие вкусняшки",
-  "icon": "croptopia:cheese_cake"
+  "icon": "croptopia:cheese_cake",
+  "name": "Десерты"
 }

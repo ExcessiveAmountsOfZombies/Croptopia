@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:cherry_pie",
+  "name": "Вишневий пиріг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cherry_pie",
+      "text": "Рецепт вишневого пирога."
+    }
+  ]
+}

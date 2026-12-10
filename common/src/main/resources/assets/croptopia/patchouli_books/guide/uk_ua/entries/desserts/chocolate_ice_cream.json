@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/frozen_desserts",
+  "icon": "croptopia:chocolate_ice_cream",
+  "name": "Шоколадне морозиво",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chocolate_ice_cream",
+      "text": "Рецепт шоколадного морозива."
+    }
+  ]
+}

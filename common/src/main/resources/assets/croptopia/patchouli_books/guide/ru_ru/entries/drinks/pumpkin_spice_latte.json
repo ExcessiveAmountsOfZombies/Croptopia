@@ -1,7 +1,7 @@
 {
-  "name": "Тыквенный кофе латте с пряностями",
+  "category": "croptopia:drinks/tea_and_coffee",
   "icon": "croptopia:pumpkin_spice_latte",
-  "category": "croptopia:drinks",
+  "name": "Тыквенный кофе латте с пряностями",
   "pages": [
     {
       "type": "patchouli:crafting",

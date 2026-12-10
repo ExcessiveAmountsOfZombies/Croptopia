@@ -1,5 +1,5 @@
 {
-  "name": "Meals",
   "description": "Hearty meals to fill you up.",
-  "icon": "croptopia:hamburger"
+  "icon": "croptopia:hamburger",
+  "name": "Meals"
 }

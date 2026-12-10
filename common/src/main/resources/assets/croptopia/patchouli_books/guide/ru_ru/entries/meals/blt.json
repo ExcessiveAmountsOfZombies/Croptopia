@@ -1,7 +1,7 @@
 {
-  "name": "Сэндвич БСТ",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:blt",
-  "category": "croptopia:meals",
+  "name": "Сэндвич БСТ",
   "pages": [
     {
       "type": "patchouli:crafting",

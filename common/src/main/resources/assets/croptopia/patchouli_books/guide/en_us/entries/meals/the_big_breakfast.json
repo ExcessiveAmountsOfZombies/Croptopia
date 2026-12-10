@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:the_big_breakfast",
+  "name": "The Big Breakfast",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:the_big_breakfast"
+    }
+  ]
+}

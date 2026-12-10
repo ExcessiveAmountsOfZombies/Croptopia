@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/tea_and_coffee",
+  "icon": "croptopia:coffee",
+  "name": "Кава",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:coffee",
+      "text": "Рецепт кави."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "Pizza phô mai",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:cheese_pizza",
-  "category": "croptopia:meals",
+  "name": "Pizza phô mai",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:egg_roll",
+  "name": "Яєчний рулет",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:egg_roll",
+      "text": "Рецепт приготування яєчного рулета."
+    }
+  ]
+}

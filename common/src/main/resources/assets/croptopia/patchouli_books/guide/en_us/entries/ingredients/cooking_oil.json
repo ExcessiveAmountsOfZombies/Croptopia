@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
+  "icon": "croptopia:cooking_oil",
+  "name": "Cooking Oil",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cooking_oil"
+    }
+  ]
+}

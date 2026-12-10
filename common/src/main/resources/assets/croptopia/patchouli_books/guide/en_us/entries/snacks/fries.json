@@ -1,7 +1,7 @@
 {
-  "name": "Fries",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:french_fries",
-  "category": "croptopia:snacks",
+  "name": "Fries",
   "pages": [
     {
       "type": "patchouli:crafting",

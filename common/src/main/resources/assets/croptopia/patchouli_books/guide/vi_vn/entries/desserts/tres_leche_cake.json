@@ -1,7 +1,7 @@
 {
-  "name": "Bánh gato kem sữa",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:tres_leche_cake",
-  "category": "croptopia:desserts",
+  "name": "Bánh gato kem sữa",
   "pages": [
     {
       "type": "patchouli:crafting",

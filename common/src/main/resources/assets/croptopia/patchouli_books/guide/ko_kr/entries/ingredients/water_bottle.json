@@ -1,11 +1,11 @@
 {
-  "name": "물에 담긴 병",
+  "category": "croptopia:ingredients/dyes_and_other_supplies",
   "icon": "croptopia:water_bottle",
-  "category": "croptopia:ingredients",
+  "name": "물에 담긴 병",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_water_bottle",
+      "recipe": "croptopia:water_bottle",
       "text": "물에 담긴 병 레시피. 바닐라의 물병과는 다르게 요리용 물병이랍니다."
     }
   ]

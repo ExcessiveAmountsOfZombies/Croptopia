@@ -1,7 +1,7 @@
 {
-  "name": "Фаршированный перец чили",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chili_relleno",
-  "category": "croptopia:meals",
+  "name": "Фаршированный перец чили",
   "pages": [
     {
       "type": "patchouli:crafting",

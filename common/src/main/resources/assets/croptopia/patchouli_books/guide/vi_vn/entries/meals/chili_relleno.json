@@ -1,7 +1,7 @@
 {
-  "name": "Ớt xanh nhồi thịt băm phủ trứng",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:chili_relleno",
-  "category": "croptopia:meals",
+  "name": "Ớt xanh nhồi thịt băm phủ trứng",
   "pages": [
     {
       "type": "patchouli:crafting",

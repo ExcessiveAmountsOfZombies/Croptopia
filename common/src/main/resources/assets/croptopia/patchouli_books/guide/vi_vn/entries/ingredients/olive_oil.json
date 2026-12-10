@@ -1,7 +1,7 @@
 {
-  "name": "Dầu ô liu",
+  "category": "croptopia:ingredients/sauces_oils_and_seasonings",
   "icon": "croptopia:olive_oil",
-  "category": "croptopia:ingredients",
+  "name": "Dầu ô liu",
   "pages": [
     {
       "type": "patchouli:crafting",

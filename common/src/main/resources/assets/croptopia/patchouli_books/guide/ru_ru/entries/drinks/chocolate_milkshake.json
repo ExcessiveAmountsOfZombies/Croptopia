@@ -1,7 +1,7 @@
 {
-  "name": "Шоколадный молочный коктейль",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:chocolate_milkshake",
-  "category": "croptopia:drinks",
+  "name": "Шоколадный молочный коктейль",
   "pages": [
     {
       "type": "patchouli:crafting",

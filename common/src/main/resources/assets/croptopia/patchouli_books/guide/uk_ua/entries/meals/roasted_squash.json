@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:roasted_squash",
+  "name": "Смажений кабак",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_squash",
+      "text": "Рецепт смаженого кабака."
+    }
+  ]
+}

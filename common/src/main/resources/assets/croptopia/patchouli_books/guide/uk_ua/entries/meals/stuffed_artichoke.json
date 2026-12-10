@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:stuffed_artichoke",
+  "name": "Фарш. артишок",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:stuffed_artichoke",
+      "text": "Рецепт фаршированого артишоку."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "피자",
+  "category": "croptopia:meals/grains_and_dairy",
   "icon": "croptopia:pizza",
-  "category": "croptopia:meals",
+  "name": "피자",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,11 +1,11 @@
 {
-  "name": "Ratatouille",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:ratatouille",
-  "category": "croptopia:meals",
+  "name": "Ratatouille",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_ratatouille",
+      "recipe": "croptopia:ratatouille",
       "text": "\"Ratatouille, nay chúng ta làm món gì đây?\""
     }
   ]

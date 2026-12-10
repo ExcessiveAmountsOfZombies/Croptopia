@@ -1,5 +1,5 @@
 {
-  "name": "Ингредиенты",
   "description": "То, что может понадобится при готовке.",
-  "icon": "croptopia:flour"
+  "icon": "croptopia:flour",
+  "name": "Ингредиенты"
 }

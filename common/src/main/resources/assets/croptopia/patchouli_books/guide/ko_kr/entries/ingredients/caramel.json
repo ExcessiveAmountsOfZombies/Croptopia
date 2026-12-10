@@ -1,12 +1,20 @@
 {
-  "name": "캐러멜",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:caramel",
-  "category": "croptopia:ingredients",
+  "name": "캐러멜",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:caramel_from_sugar",
       "text": "캐러멜 레시피"
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:caramel"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:caramel_from_smoking_sugar"
     }
   ]
 }

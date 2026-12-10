@@ -1,7 +1,7 @@
 {
-  "name": "Клубничный коктейль",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:strawberry_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Клубничный коктейль",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Pecan Pie",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:pecan_pie",
-  "category": "croptopia:desserts",
+  "name": "Pecan Pie",
   "pages": [
     {
       "type": "patchouli:crafting",

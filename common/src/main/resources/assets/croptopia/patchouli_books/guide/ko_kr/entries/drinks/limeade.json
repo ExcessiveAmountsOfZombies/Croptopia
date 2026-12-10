@@ -1,7 +1,7 @@
 {
-  "name": "라임에이드",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:limeade",
-  "category": "croptopia:drinks",
+  "name": "라임에이드",
   "pages": [
     {
       "type": "patchouli:crafting",

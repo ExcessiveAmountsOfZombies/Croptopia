@@ -1,11 +1,11 @@
 {
-  "name": "Eggplant Parmesan",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:eggplant_parmesan",
-  "category": "croptopia:meals",
+  "name": "Eggplant Parmesan",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_eggplant_parmesan",
+      "recipe": "croptopia:eggplant_parmesan",
       "text": "Recipe"
     }
   ]

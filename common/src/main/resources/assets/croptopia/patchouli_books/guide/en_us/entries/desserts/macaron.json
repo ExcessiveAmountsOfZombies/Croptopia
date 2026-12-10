@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
+  "icon": "croptopia:macaron",
+  "name": "Macaron",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:macaron"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "선인장 열매 주스",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:saguaro_juice",
-  "category": "croptopia:drinks",
+  "name": "선인장 열매 주스",
   "pages": [
     {
       "type": "patchouli:crafting",

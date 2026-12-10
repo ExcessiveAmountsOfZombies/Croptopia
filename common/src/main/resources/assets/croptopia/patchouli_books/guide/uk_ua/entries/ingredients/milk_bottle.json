@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:ingredients/dairy",
+  "icon": "croptopia:milk_bottle",
+  "name": "Пляшка молока",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:milk_bottle",
+      "text": "Рецепт пляшок молока."
+    }
+  ]
+}

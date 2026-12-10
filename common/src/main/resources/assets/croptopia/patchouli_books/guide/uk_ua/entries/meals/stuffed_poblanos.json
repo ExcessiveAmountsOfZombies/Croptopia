@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:stuffed_poblanos",
+  "name": "Фарш. перець",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:stuffed_poblanos",
+      "text": "Рецепт фаршированого перцю."
+    }
+  ]
+}

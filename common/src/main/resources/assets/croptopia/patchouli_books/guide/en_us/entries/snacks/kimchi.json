@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:snacks/vegetables_and_legumes",
+  "icon": "croptopia:kimchi",
+  "name": "Kimchi",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kimchi"
+    }
+  ]
+}

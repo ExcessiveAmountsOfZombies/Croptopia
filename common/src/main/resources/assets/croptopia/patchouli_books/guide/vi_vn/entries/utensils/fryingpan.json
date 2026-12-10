@@ -1,7 +1,7 @@
 {
-  "name": "Nồi nấu ăn",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:cooking_pot",
-  "category": "croptopia:utensils",
+  "name": "Nồi nấu ăn",
   "pages": [
     {
       "type": "patchouli:crafting",

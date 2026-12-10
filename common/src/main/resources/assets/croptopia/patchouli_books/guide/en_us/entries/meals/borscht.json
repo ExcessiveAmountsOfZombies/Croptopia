@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:borscht",
+  "name": "Borscht",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:borscht"
+    }
+  ]
+}

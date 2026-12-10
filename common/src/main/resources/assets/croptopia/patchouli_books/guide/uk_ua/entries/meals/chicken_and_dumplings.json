@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:chicken_and_dumplings",
+  "name": "Кур. з дамплінґами",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chicken_and_dumplings",
+      "text": "Рецепт курятини з дамплінґами."
+    }
+  ]
+}

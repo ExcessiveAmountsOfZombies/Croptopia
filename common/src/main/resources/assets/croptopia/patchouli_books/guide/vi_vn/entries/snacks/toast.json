@@ -1,12 +1,20 @@
 {
-  "name": "Bánh mì nướng",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast",
-  "category": "croptopia:snacks",
+  "name": "Bánh mì nướng",
   "pages": [
     {
       "type": "patchouli:smelting",
       "recipe": "croptopia:toast_from_bread",
       "text": "Công thức làm bánh mì nướng."
+    },
+    {
+      "type": "patchouli:campfire",
+      "recipe": "croptopia:toast"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:toast_from_smoking_bread"
     }
   ]
 }

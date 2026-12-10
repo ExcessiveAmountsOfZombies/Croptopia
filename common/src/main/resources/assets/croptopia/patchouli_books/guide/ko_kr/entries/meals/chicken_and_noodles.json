@@ -1,7 +1,7 @@
 {
-  "name": "닭고기 국수",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:chicken_and_noodles",
-  "category": "croptopia:meals",
+  "name": "닭고기 국수",
   "pages": [
     {
       "type": "patchouli:crafting",

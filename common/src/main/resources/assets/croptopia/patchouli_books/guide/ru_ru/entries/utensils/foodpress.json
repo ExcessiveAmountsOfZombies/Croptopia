@@ -1,7 +1,7 @@
 {
-  "name": "Пищевой пресс",
+  "category": "croptopia:utensils/tools_and_guide",
   "icon": "croptopia:food_press",
-  "category": "croptopia:utensils",
+  "name": "Пищевой пресс",
   "pages": [
     {
       "type": "patchouli:crafting",

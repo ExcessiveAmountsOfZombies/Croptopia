@@ -1,7 +1,7 @@
 {
-  "name": "Egg Roll",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:egg_roll",
-  "category": "croptopia:meals",
+  "name": "Egg Roll",
   "pages": [
     {
       "type": "patchouli:crafting",

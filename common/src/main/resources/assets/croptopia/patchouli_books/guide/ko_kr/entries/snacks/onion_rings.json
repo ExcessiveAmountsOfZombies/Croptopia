@@ -1,7 +1,7 @@
 {
-  "name": "양파 링",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:onion_rings",
-  "category": "croptopia:snacks",
+  "name": "양파 링",
   "pages": [
     {
       "type": "patchouli:crafting",

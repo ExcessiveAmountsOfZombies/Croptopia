@@ -1,7 +1,7 @@
 {
-  "name": "Gà hạt điều",
+  "category": "croptopia:meals/poultry_and_eggs",
   "icon": "croptopia:cashew_chicken",
-  "category": "croptopia:meals",
+  "name": "Gà hạt điều",
   "pages": [
     {
       "type": "patchouli:crafting",

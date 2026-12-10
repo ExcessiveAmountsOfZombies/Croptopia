@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/vegetables_and_legumes",
+  "icon": "croptopia:pumpkin_soup",
+  "name": "Pumpkin Soup",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pumpkin_soup"
+    }
+  ]
+}

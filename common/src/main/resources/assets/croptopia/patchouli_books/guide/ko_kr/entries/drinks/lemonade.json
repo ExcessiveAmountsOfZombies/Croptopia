@@ -1,7 +1,7 @@
 {
-  "name": "레모네이드",
+  "category": "croptopia:drinks/juices_and_lemonades",
   "icon": "croptopia:lemonade",
-  "category": "croptopia:drinks",
+  "name": "레모네이드",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Kale Smoothie",
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
   "icon": "croptopia:kale_smoothie",
-  "category": "croptopia:drinks",
+  "name": "Kale Smoothie",
   "pages": [
     {
       "type": "patchouli:crafting",

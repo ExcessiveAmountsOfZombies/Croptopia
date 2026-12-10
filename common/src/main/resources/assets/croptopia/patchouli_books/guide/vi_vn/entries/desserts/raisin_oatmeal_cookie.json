@@ -1,7 +1,7 @@
 {
-  "name": "Bánh quy yến mạch nho khô",
+  "category": "croptopia:desserts/cakes_cookies_and_pastries",
   "icon": "croptopia:raisin_oatmeal_cookie",
-  "category": "croptopia:desserts",
+  "name": "Bánh quy yến mạch nho khô",
   "pages": [
     {
       "type": "patchouli:crafting",

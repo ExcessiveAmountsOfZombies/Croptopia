@@ -1,0 +1,13 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:blt",
+  "name": "Сендвіч БСП",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:blt",
+      "text": "Рецепт сендвіча з беконом, салатом і помідором.",
+      "title": "Сендвіч БСП"
+    }
+  ]
+}

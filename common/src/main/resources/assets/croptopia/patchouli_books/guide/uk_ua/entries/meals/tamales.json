@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:tamales",
+  "name": "Тамал",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tamales",
+      "text": "Рецепт тамалу."
+    }
+  ]
+}

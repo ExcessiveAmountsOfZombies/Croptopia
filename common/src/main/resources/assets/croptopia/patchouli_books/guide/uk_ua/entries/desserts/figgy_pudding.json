@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/sweets_and_puddings",
+  "icon": "croptopia:figgy_pudding",
+  "name": "Інжировий пудинг",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:figgy_pudding",
+      "text": "Рецепт інжирового пудингу."
+    }
+  ]
+}

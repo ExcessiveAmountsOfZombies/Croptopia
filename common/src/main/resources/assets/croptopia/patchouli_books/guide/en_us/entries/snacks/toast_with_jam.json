@@ -1,7 +1,7 @@
 {
-  "name": "Toast with Jam",
+  "category": "croptopia:snacks/grains_and_dairy",
   "icon": "croptopia:toast_with_jam",
-  "category": "croptopia:snacks",
+  "name": "Toast with Jam",
   "pages": [
     {
       "type": "patchouli:crafting",

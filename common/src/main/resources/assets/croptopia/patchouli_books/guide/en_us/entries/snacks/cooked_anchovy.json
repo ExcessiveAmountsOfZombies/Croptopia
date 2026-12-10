@@ -1,0 +1,15 @@
+{
+  "category": "croptopia:snacks/fish_and_seafood",
+  "icon": "croptopia:cooked_anchovy",
+  "name": "Cooked Anchovy",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_anchovy_from_anchovy"
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_anchovy_from_smoking_anchovy"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "name": "병에 담긴 우유",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:milk_bottle",
-  "category": "croptopia:ingredients",
+  "name": "병에 담긴 우유",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_milk_bottle",
+      "recipe": "croptopia:milk_bottle",
       "text": "병에 담긴 우유 레시피"
     }
   ]

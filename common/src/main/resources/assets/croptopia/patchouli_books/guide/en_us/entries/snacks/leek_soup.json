@@ -1,7 +1,7 @@
 {
-  "name": "Leek Soup",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:leek_soup",
-  "category": "croptopia:snacks",
+  "name": "Leek Soup",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,7 @@
+{
+  "parent": "croptopia:ingredients",
+  "description": "",
+  "icon": "croptopia:cheese",
+  "name": "Dairy",
+  "sortnum": 1
+}

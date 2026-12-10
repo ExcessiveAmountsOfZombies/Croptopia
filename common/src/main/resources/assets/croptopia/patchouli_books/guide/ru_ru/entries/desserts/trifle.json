@@ -1,11 +1,11 @@
 {
-  "name": "Трайфл",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:trifle",
-  "category": "croptopia:desserts",
+  "name": "Трайфл",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_trifle",
+      "recipe": "croptopia:trifle",
       "text": "Рецепт Трайфла."
     }
   ]

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:meals/poultry_and_eggs",
+  "icon": "croptopia:fried_chicken",
+  "name": "Смажена курятина",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fried_chicken",
+      "text": "Рецепт смаженої курятини."
+    }
+  ]
+}

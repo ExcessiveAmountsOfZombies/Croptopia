@@ -1,11 +1,11 @@
 {
-  "name": "Bánh bít tết phi lê phủ patê nướng",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:beef_wellington",
-  "category": "croptopia:meals",
+  "name": "Bánh bít tết phi lê phủ patê nướng",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_beef_wellington",
+      "recipe": "croptopia:beef_wellington",
       "text": "Công thức làm bánh bít tết phi lê phủ patê nướng."
     }
   ]

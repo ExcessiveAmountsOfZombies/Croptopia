@@ -1,11 +1,11 @@
 {
-  "name": "감자 수프",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:potato_soup",
-  "category": "croptopia:meals",
+  "name": "감자 수프",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_potato_soup",
+      "recipe": "croptopia:potato_soup",
       "text": "감자 수프 레시피"
     }
   ]

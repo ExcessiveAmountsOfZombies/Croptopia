@@ -1,11 +1,11 @@
 {
-  "name": "무화과 푸딩",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:figgy_pudding",
-  "category": "croptopia:desserts",
+  "name": "무화과 푸딩",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_figgy_pudding",
+      "recipe": "croptopia:figgy_pudding",
       "text": "무화과 푸딩 레시피"
     }
   ]

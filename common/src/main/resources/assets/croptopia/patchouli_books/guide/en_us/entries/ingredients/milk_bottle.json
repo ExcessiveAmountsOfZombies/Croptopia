@@ -1,11 +1,11 @@
 {
-  "name": "Milk Bottle",
+  "category": "croptopia:ingredients/dairy",
   "icon": "croptopia:milk_bottle",
-  "category": "croptopia:ingredients",
+  "name": "Milk Bottle",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_milk_bottle",
+      "recipe": "croptopia:milk_bottle",
       "text": "Recipe for milk bottles."
     }
   ]

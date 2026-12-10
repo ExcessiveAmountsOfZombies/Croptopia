@@ -1,11 +1,11 @@
 {
-  "name": "Buttered Green Beans",
+  "category": "croptopia:meals/vegetables_and_legumes",
   "icon": "croptopia:buttered_green_beans",
-  "category": "croptopia:meals",
+  "name": "Buttered Green Beans",
   "pages": [
     {
       "type": "patchouli:crafting",
-      "recipe": "croptopia:shaped_buttered_green_beans",
+      "recipe": "croptopia:buttered_green_beans",
       "text": "Recipe"
     }
   ]

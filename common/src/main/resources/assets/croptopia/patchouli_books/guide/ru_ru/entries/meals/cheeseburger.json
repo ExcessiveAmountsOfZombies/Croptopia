@@ -1,7 +1,7 @@
 {
-  "name": "Чизбургер",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cheeseburger",
-  "category": "croptopia:meals",
+  "name": "Чизбургер",
   "pages": [
     {
       "type": "patchouli:crafting",

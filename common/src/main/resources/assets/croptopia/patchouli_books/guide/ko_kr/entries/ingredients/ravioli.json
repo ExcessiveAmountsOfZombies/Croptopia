@@ -1,7 +1,7 @@
 {
-  "name": "라비올리",
+  "category": "croptopia:ingredients/baking_staples",
   "icon": "croptopia:ravioli",
-  "category": "croptopia:ingredients",
+  "name": "라비올리",
   "pages": [
     {
       "type": "patchouli:crafting",

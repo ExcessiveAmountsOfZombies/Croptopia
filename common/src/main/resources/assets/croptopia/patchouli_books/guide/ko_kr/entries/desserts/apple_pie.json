@@ -1,7 +1,7 @@
 {
-  "name": "사과 파이",
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
   "icon": "croptopia:apple_pie",
-  "category": "croptopia:desserts",
+  "name": "사과 파이",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:drinks/smoothies_and_milk_drinks",
+  "icon": "croptopia:chocolate_milkshake",
+  "name": "Шоколадний мілкшейк",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chocolate_milkshake",
+      "text": "Рецепт шоколадного мілкшейку."
+    }
+  ]
+}

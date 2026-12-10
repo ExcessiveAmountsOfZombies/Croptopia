@@ -1,0 +1,12 @@
+{
+  "category": "croptopia:desserts/pies_and_fruit_bakes",
+  "icon": "croptopia:treacle_tart",
+  "name": "Тарт із патокою",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:treacle_tart",
+      "text": "Рецепт тарта з патокою."
+    }
+  ]
+}

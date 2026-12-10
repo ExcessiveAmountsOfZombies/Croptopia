@@ -1,0 +1,16 @@
+{
+  "category": "croptopia:snacks/meat_and_eggs",
+  "icon": "croptopia:cooked_bacon",
+  "name": "Смажений бекон",
+  "pages": [
+    {
+      "type": "patchouli:smelting",
+      "recipe": "croptopia:cooked_bacon_from_bacon",
+      "text": "Рецепт приготування смаженого бекону."
+    },
+    {
+      "type": "patchouli:smoking",
+      "recipe": "croptopia:cooked_bacon_from_smoking_bacon"
+    }
+  ]
+}

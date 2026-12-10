@@ -1,7 +1,7 @@
 {
-  "name": "Almond Brittle",
+  "category": "croptopia:desserts/sweets_and_puddings",
   "icon": "croptopia:almond_brittle",
-  "category": "croptopia:desserts",
+  "name": "Almond Brittle",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,7 +1,7 @@
 {
-  "name": "Rum",
+  "category": "croptopia:drinks/brewing",
   "icon": "croptopia:rum",
-  "category": "croptopia:drinks",
+  "name": "Rum",
   "pages": [
     {
       "type": "patchouli:crafting",

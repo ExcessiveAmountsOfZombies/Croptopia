@@ -1,7 +1,7 @@
 {
-  "name": "Pineapple Pepperoni Pizza",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:pineapple_pepperoni_pizza",
-  "category": "croptopia:meals",
+  "name": "Pineapple Pepperoni Pizza",
   "pages": [
     {
       "type": "patchouli:crafting",

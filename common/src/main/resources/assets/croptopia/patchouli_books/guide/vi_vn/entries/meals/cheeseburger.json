@@ -1,7 +1,7 @@
 {
-  "name": "Bánh mì kẹp phô mai",
+  "category": "croptopia:meals/meat",
   "icon": "croptopia:cheeseburger",
-  "category": "croptopia:meals",
+  "name": "Bánh mì kẹp phô mai",
   "pages": [
     {
       "type": "patchouli:crafting",

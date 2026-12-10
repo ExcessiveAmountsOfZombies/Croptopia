@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/fish_and_seafood",
+  "icon": "croptopia:grilled_oysters",
+  "name": "Grilled Oysters",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grilled_oysters"
+    }
+  ]
+}

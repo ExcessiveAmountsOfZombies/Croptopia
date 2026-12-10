@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/meat",
+  "icon": "croptopia:ham_sandwich",
+  "name": "Ham Sandwich",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ham_sandwich"
+    }
+  ]
+}

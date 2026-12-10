@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:crops/seeds",
+  "icon": "croptopia:cauliflower_seed",
+  "name": "Cauliflower Seeds",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cauliflower_seed"
+    }
+  ]
+}

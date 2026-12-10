@@ -1,7 +1,7 @@
 {
-  "name": "Onion Rings",
+  "category": "croptopia:snacks/vegetables_and_legumes",
   "icon": "croptopia:onion_rings",
-  "category": "croptopia:snacks",
+  "name": "Onion Rings",
   "pages": [
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,11 @@
+{
+  "category": "croptopia:meals/grains_and_dairy",
+  "icon": "croptopia:fried_rice",
+  "name": "Fried Rice",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fried_rice"
+    }
+  ]
+}
