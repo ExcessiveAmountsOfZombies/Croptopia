@@ -223,8 +223,8 @@ public class CroptopiaRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_iron", has(Items.IRON_INGOT))
                 .save(exporter);
         shaped(MISC, KNIFE)
-                .pattern(" #")
-                .pattern("i ")
+                .pattern("#")
+                .pattern("i")
                 .define('i', Items.STICK).define('#', Items.IRON_INGOT)
                 .unlockedBy("has_iron", has(Items.IRON_INGOT))
                 .save(exporter);
