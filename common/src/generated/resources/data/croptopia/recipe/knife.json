@@ -5,8 +5,8 @@
     "i": "minecraft:stick"
   },
   "pattern": [
-    " #",
-    "i "
+    "#",
+    "i"
   ],
   "result": {
     "id": "croptopia:knife"
