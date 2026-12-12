@@ -336,6 +336,7 @@ public class CroptopiaItemTagProvider extends CroptopiaIndependentItemTagProvide
                 Content.EGG_FRIED_RICE,
                 Content.FRIED_RICE,
                 Content.VEGGIE_FRIED_RICE,
+                Content.SESAME_CHICKEN,
                 Content.ORANGE_CHICKEN,
                 Content.PINEAPPLE_CHICKEN,
                 Content.TERYAKI_CHICKEN,

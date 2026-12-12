@@ -2325,6 +2325,13 @@ public class CroptopiaRecipeProvider extends RecipeProvider {
                 .save(exporter);
 
 
+        shaped(FOOD, SESAME_CHICKEN)
+                .pattern("12")
+                .define('1', independentTag("sesames"))
+                .define('2', Items.CHICKEN)
+                .unlockedBy("has_sesame", has(independentTag("sesames")))
+                .save(exporter);
+
         shaped(FOOD, ORANGE_CHICKEN)
                 .pattern("12")
                 .pattern(" 3")

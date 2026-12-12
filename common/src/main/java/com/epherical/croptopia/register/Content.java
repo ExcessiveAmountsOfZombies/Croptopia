@@ -478,7 +478,7 @@ public class Content {
     public static Item EGG_FRIED_RICE; // rice, egg, soy sauce, salt,
     public static Item FRIED_RICE; // rice, soy sauce, <MIXED INGREDIENT (beef, pork, shrimp, tofu) (create tag)>, salt,
     public static Item VEGGIE_FRIED_RICE; // rice, soy sauce, green onion, carrot, green beans, salt
-    public static Item SESAME_CHICKEN; // no recipe
+    public static Item SESAME_CHICKEN; // SHAPED, 1x sesame (#c:sesames), 1x minecraft chicken.
     public static Item ORANGE_CHICKEN; // SHAPED, 1x orange, 1x minecraft chicken, pepper.
     public static Item PINEAPPLE_CHICKEN; // Shaped 1x pineapple, 1x minecraft chicken
     public static Item TERYAKI_CHICKEN; // 1x Chicken, 1x soy sauce, pepper
