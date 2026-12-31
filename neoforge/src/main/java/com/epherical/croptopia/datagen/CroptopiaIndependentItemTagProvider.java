@@ -299,7 +299,6 @@ public class CroptopiaIndependentItemTagProvider extends IntrinsicHolderTagsProv
                 .add(Content.AVOCADO.asItem())
                 .add(Content.COCONUT.asItem())
                 .add(Content.CORN.asItem())
-                .add(Content.OLIVE.asItem())
                 .add(Content.PEANUT.asItem())
                 .add(Content.SOYBEAN.asItem())
                 .add(Content.WALNUT.asItem());
